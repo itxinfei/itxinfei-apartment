@@ -714,3 +714,14 @@
     - 表单所需接口
         - `根据房间ID查询可选支付方式列表`
         - `根据房间ID查询可选租期列表`
+
+## License
+
+本项目基于 [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) 开源，详见根目录 [LICENSE](LICENSE)。
+
+## 联系
+
+- 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
+- QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
+- 微信公众号：心飞为你飞
+- Gitee：[gitee.com/itxinfei/itxinfei-apartment](https://gitee.com/itxinfei/itxinfei-apartment)
