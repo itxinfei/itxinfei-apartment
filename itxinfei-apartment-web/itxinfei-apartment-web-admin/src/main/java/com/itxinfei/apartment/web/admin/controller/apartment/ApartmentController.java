@@ -1,14 +1,14 @@
-package com.atguigu.lease.web.admin.controller.apartment;
+package com.itxinfei.apartment.web.admin.controller.apartment;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.ApartmentInfo;
-import com.atguigu.lease.model.enums.ReleaseStatus;
-import com.atguigu.lease.web.admin.service.ApartmentInfoService;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentDetailVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentItemVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentQueryVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentSubmitVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.ApartmentInfo;
+import com.itxinfei.apartment.model.enums.ReleaseStatus;
+import com.itxinfei.apartment.web.admin.service.ApartmentInfoService;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentDetailVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentItemVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentQueryVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentSubmitVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;

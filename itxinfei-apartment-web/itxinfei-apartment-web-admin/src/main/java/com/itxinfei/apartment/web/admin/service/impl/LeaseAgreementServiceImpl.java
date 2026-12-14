@@ -1,14 +1,14 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.model.entity.*;
-import com.atguigu.lease.web.admin.mapper.ApartmentInfoMapper;
-import com.atguigu.lease.web.admin.mapper.LeaseAgreementMapper;
-import com.atguigu.lease.web.admin.service.*;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementQueryVo;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementVo;
+import com.itxinfei.apartment.model.entity.*;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentInfoMapper;
+import com.itxinfei.apartment.web.admin.mapper.LeaseAgreementMapper;
+import com.itxinfei.apartment.web.admin.service.*;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementQueryVo;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Lazy;

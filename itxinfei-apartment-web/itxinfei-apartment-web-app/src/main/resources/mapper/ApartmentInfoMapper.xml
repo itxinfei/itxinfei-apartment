@@ -2,10 +2,10 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.app.mapper.ApartmentInfoMapper">
+<mapper namespace="com.itxinfei.apartment.web.app.mapper.ApartmentInfoMapper">
 
 <!--    ApartmentInfo selectApartmentById(Long id);-->
-    <select id="selectApartmentById" resultType="com.atguigu.lease.model.entity.ApartmentInfo">
+    <select id="selectApartmentById" resultType="com.itxinfei.apartment.model.entity.ApartmentInfo">
         select id,
                name,
                introduction,
@@ -25,7 +25,7 @@
     </select>
 
 <!--    ApartmentInfo selectApartmentDetailedById(Long id);-->
-    <select id="selectApartmentDetailedById" resultType="com.atguigu.lease.model.entity.ApartmentInfo">
+    <select id="selectApartmentDetailedById" resultType="com.itxinfei.apartment.model.entity.ApartmentInfo">
         select id,
                name,
                introduction,

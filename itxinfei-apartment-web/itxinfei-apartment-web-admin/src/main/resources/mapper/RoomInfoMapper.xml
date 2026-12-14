@@ -2,11 +2,11 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.RoomInfoMapper">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.RoomInfoMapper">
     <!--    IPage<RoomItemVo> queryRoomPage(Page<RoomItemVo> page, @Param("queryVo") RoomQueryVo queryVo);-->
-    <resultMap id="RoomItemVoMap" type="com.atguigu.lease.web.admin.vo.room.RoomItemVo">
+    <resultMap id="RoomItemVoMap" type="com.itxinfei.apartment.web.admin.vo.room.RoomItemVo">
         <id property="id" column="id"/>
-        <association property="apartmentInfo" javaType="com.atguigu.lease.model.entity.ApartmentInfo">
+        <association property="apartmentInfo" javaType="com.itxinfei.apartment.model.entity.ApartmentInfo">
             <id property="id" column="apart_id"/>
             <result property="isRelease" column="apart_is_release"/>
         </association>

@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.controller.user;
+package com.itxinfei.apartment.web.admin.controller.user;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.UserInfo;
-import com.atguigu.lease.model.enums.BaseStatus;
-import com.atguigu.lease.web.admin.service.UserInfoService;
-import com.atguigu.lease.web.admin.vo.user.UserInfoQueryVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.UserInfo;
+import com.itxinfei.apartment.model.enums.BaseStatus;
+import com.itxinfei.apartment.web.admin.service.UserInfoService;
+import com.itxinfei.apartment.web.admin.vo.user.UserInfoQueryVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;

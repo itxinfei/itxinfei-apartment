@@ -1,8 +1,8 @@
-package com.atguigu.lease.web.admin.vo.apartment;
+package com.itxinfei.apartment.web.admin.vo.apartment;
 
 
-import com.atguigu.lease.model.entity.ApartmentInfo;
-import com.atguigu.lease.web.admin.vo.graph.GraphVo;
+import com.itxinfei.apartment.model.entity.ApartmentInfo;
+import com.itxinfei.apartment.web.admin.vo.graph.GraphVo;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

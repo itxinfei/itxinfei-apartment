@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.app.controller.history;
+package com.itxinfei.apartment.web.app.controller.history;
 
 
-import com.atguigu.lease.common.context.LoginUserContext;
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.BrowsingHistory;
-import com.atguigu.lease.web.app.service.BrowsingHistoryService;
-import com.atguigu.lease.web.app.vo.history.HistoryItemVo;
+import com.itxinfei.apartment.common.context.LoginUserContext;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.BrowsingHistory;
+import com.itxinfei.apartment.web.app.service.BrowsingHistoryService;
+import com.itxinfei.apartment.web.app.vo.history.HistoryItemVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import io.swagger.v3.oas.annotations.Operation;

@@ -1,12 +1,12 @@
-package com.atguigu.lease.web.admin.controller.lease;
+package com.itxinfei.apartment.web.admin.controller.lease;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.LeaseAgreement;
-import com.atguigu.lease.model.enums.LeaseStatus;
-import com.atguigu.lease.web.admin.service.LeaseAgreementService;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementQueryVo;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.LeaseAgreement;
+import com.itxinfei.apartment.model.enums.LeaseStatus;
+import com.itxinfei.apartment.web.admin.service.LeaseAgreementService;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementQueryVo;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
@@ -49,7 +49,7 @@ public class LeaseAgreementController {
      * PaymentType
      * LeaseTerm
     * @Param: [id]
-    * @return: com.atguigu.lease.common.result.Result<com.atguigu.lease.web.admin.vo.agreement.AgreementVo>
+    * @return: com.itxinfei.apartment.common.result.Result<com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo>
     * @Author: simonf
     * @Date: 2024/1/24
     */

@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.vo.history;
+package com.itxinfei.apartment.web.app.vo.history;
 
 
-import com.atguigu.lease.model.entity.BrowsingHistory;
-import com.atguigu.lease.model.enums.ReleaseStatus;
-import com.atguigu.lease.web.app.vo.graph.GraphVo;
+import com.itxinfei.apartment.model.entity.BrowsingHistory;
+import com.itxinfei.apartment.model.enums.ReleaseStatus;
+import com.itxinfei.apartment.web.app.vo.graph.GraphVo;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.vo.room;
+package com.itxinfei.apartment.web.app.vo.room;
 
 
-import com.atguigu.lease.model.entity.ApartmentInfo;
-import com.atguigu.lease.model.entity.LabelInfo;
-import com.atguigu.lease.web.app.vo.graph.GraphVo;
+import com.itxinfei.apartment.model.entity.ApartmentInfo;
+import com.itxinfei.apartment.model.entity.LabelInfo;
+import com.itxinfei.apartment.web.app.vo.graph.GraphVo;
 import com.baomidou.mybatisplus.annotation.TableField;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;

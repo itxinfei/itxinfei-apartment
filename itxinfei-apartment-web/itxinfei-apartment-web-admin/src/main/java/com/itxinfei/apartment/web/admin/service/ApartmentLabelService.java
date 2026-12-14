@@ -1,8 +1,8 @@
-package com.atguigu.lease.web.admin.service;
+package com.itxinfei.apartment.web.admin.service;
 
-import com.atguigu.lease.model.entity.ApartmentLabel;
-import com.atguigu.lease.model.entity.LabelInfo;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.itxinfei.apartment.model.entity.ApartmentLabel;
+import com.itxinfei.apartment.model.entity.LabelInfo;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 import java.util.List;
 

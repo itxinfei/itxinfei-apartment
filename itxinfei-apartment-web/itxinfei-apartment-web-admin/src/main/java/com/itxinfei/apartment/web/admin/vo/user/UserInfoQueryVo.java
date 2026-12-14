@@ -1,6 +1,6 @@
-package com.atguigu.lease.web.admin.vo.user;
+package com.itxinfei.apartment.web.admin.vo.user;
 
-import com.atguigu.lease.model.enums.BaseStatus;
+import com.itxinfei.apartment.model.enums.BaseStatus;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

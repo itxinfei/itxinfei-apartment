@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
-import com.atguigu.lease.model.entity.ApartmentInfo;
-import com.atguigu.lease.web.app.vo.apartment.ApartmentDetailVo;
-import com.atguigu.lease.web.app.vo.apartment.ApartmentItemVo;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.itxinfei.apartment.model.entity.ApartmentInfo;
+import com.itxinfei.apartment.web.app.vo.apartment.ApartmentDetailVo;
+import com.itxinfei.apartment.web.app.vo.apartment.ApartmentItemVo;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

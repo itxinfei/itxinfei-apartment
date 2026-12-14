@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.service.impl;
+package com.itxinfei.apartment.web.app.service.impl;
 
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.atguigu.lease.model.entity.UserInfo;
-import com.atguigu.lease.web.app.service.UserInfoService;
-import com.atguigu.lease.web.app.mapper.UserInfoMapper;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
+import com.itxinfei.apartment.model.entity.UserInfo;
+import com.itxinfei.apartment.web.app.service.UserInfoService;
+import com.itxinfei.apartment.web.app.mapper.UserInfoMapper;
 import org.springframework.stereotype.Service;
 
 /**

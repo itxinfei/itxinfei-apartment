@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.web.admin.mapper.FeeValueMapper;
-import com.atguigu.lease.web.admin.vo.fee.FeeValueVo;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.atguigu.lease.model.entity.ApartmentFeeValue;
-import com.atguigu.lease.web.admin.service.ApartmentFeeValueService;
-import com.atguigu.lease.web.admin.mapper.ApartmentFeeValueMapper;
+import com.itxinfei.apartment.web.admin.mapper.FeeValueMapper;
+import com.itxinfei.apartment.web.admin.vo.fee.FeeValueVo;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
+import com.itxinfei.apartment.model.entity.ApartmentFeeValue;
+import com.itxinfei.apartment.web.admin.service.ApartmentFeeValueService;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentFeeValueMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.controller.lease;
+package com.itxinfei.apartment.web.admin.controller.lease;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.enums.AppointmentStatus;
-import com.atguigu.lease.web.admin.service.ViewAppointmentService;
-import com.atguigu.lease.web.admin.vo.appointment.AppointmentQueryVo;
-import com.atguigu.lease.web.admin.vo.appointment.AppointmentVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.enums.AppointmentStatus;
+import com.itxinfei.apartment.web.admin.service.ViewAppointmentService;
+import com.itxinfei.apartment.web.admin.vo.appointment.AppointmentQueryVo;
+import com.itxinfei.apartment.web.admin.vo.appointment.AppointmentVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import io.swagger.v3.oas.annotations.Operation;

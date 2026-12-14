@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.service;
+package com.itxinfei.apartment.web.admin.service;
 
-import com.atguigu.lease.model.entity.SystemUser;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserItemVo;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserQueryVo;
+import com.itxinfei.apartment.model.entity.SystemUser;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserQueryVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

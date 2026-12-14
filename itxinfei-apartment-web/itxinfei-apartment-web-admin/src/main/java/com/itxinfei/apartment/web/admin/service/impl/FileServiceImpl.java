@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.common.minio.MinioProperties;
-import com.atguigu.lease.web.admin.service.FileService;
+import com.itxinfei.apartment.common.minio.MinioProperties;
+import com.itxinfei.apartment.web.admin.service.FileService;
 import io.minio.*;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

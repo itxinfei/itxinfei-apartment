@@ -1,15 +1,15 @@
-package com.atguigu.lease.web.admin.controller.login;
+package com.itxinfei.apartment.web.admin.controller.login;
 
 
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.common.utils.JwtUtil;
-import com.atguigu.lease.context.LoginUserContext;
-import com.atguigu.lease.web.admin.service.LoginService;
-import com.atguigu.lease.web.admin.vo.login.CaptchaVo;
-import com.atguigu.lease.web.admin.vo.login.LoginVo;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserInfoVo;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.common.utils.JwtUtil;
+import com.itxinfei.apartment.context.LoginUserContext;
+import com.itxinfei.apartment.web.admin.service.LoginService;
+import com.itxinfei.apartment.web.admin.vo.login.CaptchaVo;
+import com.itxinfei.apartment.web.admin.vo.login.LoginVo;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserInfoVo;
 import com.baomidou.mybatisplus.core.toolkit.StringUtils;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
@@ -29,7 +29,7 @@ public class LoginController {
      *
      * http://www.yzcopen.com/img/imgbase64
     * @Param: []
-    * @return: com.atguigu.lease.common.result.Result<com.atguigu.lease.web.admin.vo.login.CaptchaVo>
+    * @return: com.itxinfei.apartment.common.result.Result<com.itxinfei.apartment.web.admin.vo.login.CaptchaVo>
     * @Author: simonf
     * @Date: 2024/1/25
     */

@@ -1,18 +1,18 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.common.constant.RedisConstant;
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.common.utils.JwtUtil;
-import com.atguigu.lease.common.utils.ThreadLocalUtils;
-import com.atguigu.lease.model.entity.SystemUser;
-import com.atguigu.lease.model.enums.BaseStatus;
-import com.atguigu.lease.web.admin.mapper.SystemUserMapper;
-import com.atguigu.lease.web.admin.service.LoginService;
-import com.atguigu.lease.web.admin.service.SystemUserService;
-import com.atguigu.lease.web.admin.vo.login.CaptchaVo;
-import com.atguigu.lease.web.admin.vo.login.LoginVo;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserInfoVo;
+import com.itxinfei.apartment.common.constant.RedisConstant;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.common.utils.JwtUtil;
+import com.itxinfei.apartment.common.utils.ThreadLocalUtils;
+import com.itxinfei.apartment.model.entity.SystemUser;
+import com.itxinfei.apartment.model.enums.BaseStatus;
+import com.itxinfei.apartment.web.admin.mapper.SystemUserMapper;
+import com.itxinfei.apartment.web.admin.service.LoginService;
+import com.itxinfei.apartment.web.admin.service.SystemUserService;
+import com.itxinfei.apartment.web.admin.vo.login.CaptchaVo;
+import com.itxinfei.apartment.web.admin.vo.login.LoginVo;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserInfoVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.wf.captcha.SpecCaptcha;
 import com.wf.captcha.base.Captcha;
@@ -41,7 +41,7 @@ public class LoginServiceImpl implements LoginService {
      * @Description:
      * 公共方法，用于获取验证码
      * @Param: []
-     * @return: com.atguigu.lease.web.admin.vo.login.CaptchaVo
+     * @return: com.itxinfei.apartment.web.admin.vo.login.CaptchaVo
      * @Author: simonf
      * @Date: 2024/1/25
      */

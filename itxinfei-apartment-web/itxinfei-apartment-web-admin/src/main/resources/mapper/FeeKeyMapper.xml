@@ -2,12 +2,12 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.FeeKeyMapper">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.FeeKeyMapper">
 
-    <resultMap id="FeeInfoList" type="com.atguigu.lease.web.admin.vo.fee.FeeKeyVo">
+    <resultMap id="FeeInfoList" type="com.itxinfei.apartment.web.admin.vo.fee.FeeKeyVo">
         <id property="id" column="id"/>
         <result property="name" column="name"/>
-        <collection property="feeValueList" ofType="com.atguigu.lease.model.entity.FeeValue">
+        <collection property="feeValueList" ofType="com.itxinfei.apartment.model.entity.FeeValue">
             <id property="id" column="value_id"/>
             <result property="name" column="value_name"/>
             <result property="unit" column="value_unit"/>

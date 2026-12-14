@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.model.enums.ItemType;
-import com.atguigu.lease.web.admin.vo.graph.GraphVo;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.atguigu.lease.model.entity.GraphInfo;
-import com.atguigu.lease.web.admin.service.GraphInfoService;
-import com.atguigu.lease.web.admin.mapper.GraphInfoMapper;
+import com.itxinfei.apartment.model.enums.ItemType;
+import com.itxinfei.apartment.web.admin.vo.graph.GraphVo;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
+import com.itxinfei.apartment.model.entity.GraphInfo;
+import com.itxinfei.apartment.web.admin.service.GraphInfoService;
+import com.itxinfei.apartment.web.admin.mapper.GraphInfoMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

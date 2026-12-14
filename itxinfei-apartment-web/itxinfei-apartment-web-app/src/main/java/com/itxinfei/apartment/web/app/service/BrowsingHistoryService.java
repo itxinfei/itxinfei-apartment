@@ -1,10 +1,10 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
-import com.atguigu.lease.model.entity.BrowsingHistory;
-import com.atguigu.lease.web.app.vo.history.HistoryItemVo;
+import com.itxinfei.apartment.model.entity.BrowsingHistory;
+import com.itxinfei.apartment.web.app.vo.history.HistoryItemVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

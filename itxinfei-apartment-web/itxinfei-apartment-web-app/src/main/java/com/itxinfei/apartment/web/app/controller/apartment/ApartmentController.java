@@ -1,8 +1,8 @@
-package com.atguigu.lease.web.app.controller.apartment;
+package com.itxinfei.apartment.web.app.controller.apartment;
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.web.app.service.ApartmentInfoService;
-import com.atguigu.lease.web.app.vo.apartment.ApartmentDetailVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.web.app.service.ApartmentInfoService;
+import com.itxinfei.apartment.web.app.vo.apartment.ApartmentDetailVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;

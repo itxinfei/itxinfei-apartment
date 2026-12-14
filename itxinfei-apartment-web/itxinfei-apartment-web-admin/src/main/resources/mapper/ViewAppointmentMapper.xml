@@ -2,7 +2,7 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.ViewAppointmentMapper">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.ViewAppointmentMapper">
 
 <!--    SELECT-->
 <!--    va.id,-->
@@ -22,7 +22,7 @@
 <!--    LEFT JOIN apartment_info ai-->
 <!--    on va.apartment_id = ai.id-->
 
-    <select id="customAppointmentPage" resultType="com.atguigu.lease.web.admin.vo.appointment.AppointmentVo">
+    <select id="customAppointmentPage" resultType="com.itxinfei.apartment.web.admin.vo.appointment.AppointmentVo">
         SELECT
         va.id,
         va.user_id,

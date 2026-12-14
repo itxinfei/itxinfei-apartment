@@ -1,4 +1,4 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
 public interface SmsService {
 

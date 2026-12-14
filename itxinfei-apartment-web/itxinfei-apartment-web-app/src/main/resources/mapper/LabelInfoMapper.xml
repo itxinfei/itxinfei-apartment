@@ -2,11 +2,11 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.app.mapper.LabelInfoMapper">
+<mapper namespace="com.itxinfei.apartment.web.app.mapper.LabelInfoMapper">
 
 <!--    List<LabelInfo> selectListByRoomId(Long id);-->
 
-    <select id="selectListByRoomId" resultType="com.atguigu.lease.model.entity.LabelInfo">
+    <select id="selectListByRoomId" resultType="com.itxinfei.apartment.model.entity.LabelInfo">
         select id,
                type,
                name
@@ -19,7 +19,7 @@
                  and room_id = #{id})
     </select>
 
-    <select id="selectListByApartmentId" resultType="com.atguigu.lease.model.entity.LabelInfo">
+    <select id="selectListByApartmentId" resultType="com.itxinfei.apartment.model.entity.LabelInfo">
         select id,
                type,
                name

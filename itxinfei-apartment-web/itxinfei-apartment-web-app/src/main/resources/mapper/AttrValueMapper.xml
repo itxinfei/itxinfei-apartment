@@ -2,10 +2,10 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.app.mapper.AttrValueMapper">
+<mapper namespace="com.itxinfei.apartment.web.app.mapper.AttrValueMapper">
 
 <!--    List<AttrValueVo> selectListByRoomId(Long id);-->
-    <select id="selectListByRoomId" resultType="com.atguigu.lease.web.app.vo.attr.AttrValueVo">
+    <select id="selectListByRoomId" resultType="com.itxinfei.apartment.web.app.vo.attr.AttrValueVo">
         select v.id,
                v.name,
                v.attr_key_id,

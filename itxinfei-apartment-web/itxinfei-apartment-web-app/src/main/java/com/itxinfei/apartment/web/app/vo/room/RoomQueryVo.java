@@ -1,4 +1,4 @@
-package com.atguigu.lease.web.app.vo.room;
+package com.itxinfei.apartment.web.app.vo.room;
 
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;

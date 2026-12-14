@@ -1,14 +1,14 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.model.entity.SystemPost;
-import com.atguigu.lease.model.entity.SystemUser;
-import com.atguigu.lease.web.admin.mapper.SystemUserMapper;
-import com.atguigu.lease.web.admin.service.SystemPostService;
-import com.atguigu.lease.web.admin.service.SystemUserService;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserItemVo;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserQueryVo;
+import com.itxinfei.apartment.model.entity.SystemPost;
+import com.itxinfei.apartment.model.entity.SystemUser;
+import com.itxinfei.apartment.web.admin.mapper.SystemUserMapper;
+import com.itxinfei.apartment.web.admin.service.SystemPostService;
+import com.itxinfei.apartment.web.admin.service.SystemUserService;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserQueryVo;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import org.springframework.beans.BeanUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
@@ -36,7 +36,7 @@ public class SystemUserServiceImpl extends ServiceImpl<SystemUserMapper, SystemU
     * @Description:
      * `system_user`表中的`password`字段不应查询，需要在`SystemUser`的`password`字段的`@TableField`注解中增加`select=false`参数。
     * @Param: [id]
-    * @return: com.atguigu.lease.web.admin.vo.system.user.SystemUserItemVo
+    * @return: com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo
     * @Author: simonf
     * @Date: 2024/1/25
     */

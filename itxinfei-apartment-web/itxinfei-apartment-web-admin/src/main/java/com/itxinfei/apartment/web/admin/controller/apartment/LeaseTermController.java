@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.admin.controller.apartment;
+package com.itxinfei.apartment.web.admin.controller.apartment;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.LeaseTerm;
-import com.atguigu.lease.web.admin.service.LeaseTermService;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.LeaseTerm;
+import com.itxinfei.apartment.web.admin.service.LeaseTermService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;

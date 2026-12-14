@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.admin.mapper;
+package com.itxinfei.apartment.web.admin.mapper;
 
-import com.atguigu.lease.model.entity.LeaseTerm;
-import com.atguigu.lease.model.entity.RoomLeaseTerm;
+import com.itxinfei.apartment.model.entity.LeaseTerm;
+import com.itxinfei.apartment.model.entity.RoomLeaseTerm;
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
 
 import java.util.List;
@@ -10,7 +10,7 @@ import java.util.List;
 * @author liubo
 * @description 针对表【room_lease_term(房间租期管理表)】的数据库操作Mapper
 * @createDate 2023-07-24 15:48:00
-* @Entity com.atguigu.lease.model.RoomLeaseTerm
+* @Entity com.itxinfei.apartment.model.RoomLeaseTerm
 */
 public interface RoomLeaseTermMapper extends BaseMapper<RoomLeaseTerm> {
 

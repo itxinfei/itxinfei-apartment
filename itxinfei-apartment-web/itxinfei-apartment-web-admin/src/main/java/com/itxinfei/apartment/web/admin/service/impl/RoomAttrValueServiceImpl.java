@@ -1,12 +1,12 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.model.entity.AttrValue;
-import com.atguigu.lease.web.admin.mapper.AttrValueMapper;
-import com.atguigu.lease.web.admin.vo.attr.AttrValueVo;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
-import com.atguigu.lease.model.entity.RoomAttrValue;
-import com.atguigu.lease.web.admin.service.RoomAttrValueService;
-import com.atguigu.lease.web.admin.mapper.RoomAttrValueMapper;
+import com.itxinfei.apartment.model.entity.AttrValue;
+import com.itxinfei.apartment.web.admin.mapper.AttrValueMapper;
+import com.itxinfei.apartment.web.admin.vo.attr.AttrValueVo;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
+import com.itxinfei.apartment.model.entity.RoomAttrValue;
+import com.itxinfei.apartment.web.admin.service.RoomAttrValueService;
+import com.itxinfei.apartment.web.admin.mapper.RoomAttrValueMapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

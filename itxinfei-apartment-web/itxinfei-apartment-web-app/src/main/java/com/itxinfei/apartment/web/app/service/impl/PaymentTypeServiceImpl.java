@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.service.impl;
+package com.itxinfei.apartment.web.app.service.impl;
 
-import com.atguigu.lease.model.entity.PaymentType;
-import com.atguigu.lease.web.app.mapper.PaymentTypeMapper;
-import com.atguigu.lease.web.app.service.PaymentTypeService;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.itxinfei.apartment.model.entity.PaymentType;
+import com.itxinfei.apartment.web.app.mapper.PaymentTypeMapper;
+import com.itxinfei.apartment.web.app.service.PaymentTypeService;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

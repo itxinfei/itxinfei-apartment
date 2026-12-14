@@ -2,8 +2,8 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.GraphInfoMapper">
-    <select id="queryGraphVoList" resultType="com.atguigu.lease.web.admin.vo.graph.GraphVo">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.GraphInfoMapper">
+    <select id="queryGraphVoList" resultType="com.itxinfei.apartment.web.admin.vo.graph.GraphVo">
         select
             name,
             url

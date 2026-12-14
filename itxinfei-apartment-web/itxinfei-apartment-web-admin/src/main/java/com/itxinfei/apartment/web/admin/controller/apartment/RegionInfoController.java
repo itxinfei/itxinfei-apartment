@@ -1,13 +1,13 @@
-package com.atguigu.lease.web.admin.controller.apartment;
+package com.itxinfei.apartment.web.admin.controller.apartment;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.CityInfo;
-import com.atguigu.lease.model.entity.DistrictInfo;
-import com.atguigu.lease.model.entity.ProvinceInfo;
-import com.atguigu.lease.web.admin.service.CityInfoService;
-import com.atguigu.lease.web.admin.service.DistrictInfoService;
-import com.atguigu.lease.web.admin.service.ProvinceInfoService;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.CityInfo;
+import com.itxinfei.apartment.model.entity.DistrictInfo;
+import com.itxinfei.apartment.model.entity.ProvinceInfo;
+import com.itxinfei.apartment.web.admin.service.CityInfoService;
+import com.itxinfei.apartment.web.admin.service.DistrictInfoService;
+import com.itxinfei.apartment.web.admin.service.ProvinceInfoService;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;

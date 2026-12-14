@@ -1,6 +1,6 @@
-package com.atguigu.lease.web.admin.vo.system.user;
+package com.itxinfei.apartment.web.admin.vo.system.user;
 
-import com.atguigu.lease.model.entity.SystemUser;
+import com.itxinfei.apartment.model.entity.SystemUser;
 import com.baomidou.mybatisplus.annotation.TableField;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;

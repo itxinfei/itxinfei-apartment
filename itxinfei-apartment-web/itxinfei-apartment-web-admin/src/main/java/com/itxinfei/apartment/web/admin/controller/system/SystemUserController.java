@@ -1,13 +1,13 @@
-package com.atguigu.lease.web.admin.controller.system;
+package com.itxinfei.apartment.web.admin.controller.system;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.SystemPost;
-import com.atguigu.lease.model.entity.SystemUser;
-import com.atguigu.lease.model.enums.BaseStatus;
-import com.atguigu.lease.web.admin.service.SystemUserService;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserItemVo;
-import com.atguigu.lease.web.admin.vo.system.user.SystemUserQueryVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.SystemPost;
+import com.itxinfei.apartment.model.entity.SystemUser;
+import com.itxinfei.apartment.model.enums.BaseStatus;
+import com.itxinfei.apartment.web.admin.service.SystemUserService;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo;
+import com.itxinfei.apartment.web.admin.vo.system.user.SystemUserQueryVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
@@ -55,7 +55,7 @@ public class SystemUserController {
     /**
     * @Description: 返回true或false来标志用户是否可用
     * @Param: [username]
-    * @return: com.atguigu.lease.common.result.Result<java.lang.Boolean>
+    * @return: com.itxinfei.apartment.common.result.Result<java.lang.Boolean>
     * @Author: simonf
     * @Date: 2024/1/24
     */

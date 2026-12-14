@@ -1,4 +1,4 @@
-package com.atguigu.lease.context;
+package com.itxinfei.apartment.context;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;

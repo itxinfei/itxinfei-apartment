@@ -1,10 +1,10 @@
-package com.atguigu.lease.web.admin.custom.interceptor;
-import com.atguigu.lease.context.LoginUserContext;
+package com.itxinfei.apartment.web.admin.custom.interceptor;
+import com.itxinfei.apartment.context.LoginUserContext;
 
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.common.utils.JwtUtil;
-import com.atguigu.lease.common.utils.ThreadLocalUtils;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.common.utils.JwtUtil;
+import com.itxinfei.apartment.common.utils.ThreadLocalUtils;
 import com.baomidou.mybatisplus.core.toolkit.StringUtils;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
-import com.atguigu.lease.model.entity.RoomPaymentType;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.itxinfei.apartment.model.entity.RoomPaymentType;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

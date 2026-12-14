@@ -1,14 +1,14 @@
-package com.atguigu.lease.web.app.service.impl;
+package com.itxinfei.apartment.web.app.service.impl;
 
-import com.atguigu.lease.model.entity.BrowsingHistory;
-import com.atguigu.lease.web.app.mapper.BrowsingHistoryMapper;
-import com.atguigu.lease.web.app.service.BrowsingHistoryService;
-import com.atguigu.lease.web.app.vo.history.HistoryItemVo;
+import com.itxinfei.apartment.model.entity.BrowsingHistory;
+import com.itxinfei.apartment.web.app.mapper.BrowsingHistoryMapper;
+import com.itxinfei.apartment.web.app.service.BrowsingHistoryService;
+import com.itxinfei.apartment.web.app.vo.history.HistoryItemVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.scheduling.annotation.Async;

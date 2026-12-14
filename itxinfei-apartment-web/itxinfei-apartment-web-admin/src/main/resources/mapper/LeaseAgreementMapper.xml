@@ -2,23 +2,23 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.LeaseAgreementMapper">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.LeaseAgreementMapper">
 <!--    IPage<AgreementVo> customLeaseAgreementPage(IPage<AgreementVo> page, AgreementQueryVo queryVo);-->
 
-    <resultMap id="agreementVoMap" type="com.atguigu.lease.web.admin.vo.agreement.AgreementVo">
+    <resultMap id="agreementVoMap" type="com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo">
         <id property="id" column="id"/>
-        <association property="apartmentInfo" javaType="com.atguigu.lease.model.entity.ApartmentInfo">
+        <association property="apartmentInfo" javaType="com.itxinfei.apartment.model.entity.ApartmentInfo">
             <id property="id" column="apartment_id"/>
             <result property="name" column="apartment_name"/>
         </association>
-        <association property="roomInfo" javaType="com.atguigu.lease.model.entity.RoomInfo">
+        <association property="roomInfo" javaType="com.itxinfei.apartment.model.entity.RoomInfo">
             <id property="id" column="room_id"/>
         </association>
-        <association property="paymentType" javaType="com.atguigu.lease.model.entity.PaymentType">
+        <association property="paymentType" javaType="com.itxinfei.apartment.model.entity.PaymentType">
             <id property="id" column="payment_type_id"/>
             <result property="name" column="payment_type_name"/>
         </association>
-        <association property="leaseTerm" javaType="com.atguigu.lease.model.entity.LeaseTerm">
+        <association property="leaseTerm" javaType="com.itxinfei.apartment.model.entity.LeaseTerm">
             <id property="id" column="lease_term_id"/>
         </association>
     </resultMap>

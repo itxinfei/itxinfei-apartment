@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.controller.leasaterm;
+package com.itxinfei.apartment.web.app.controller.leasaterm;
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.LeaseAgreement;
-import com.atguigu.lease.model.entity.LeaseTerm;
-import com.atguigu.lease.web.app.service.LeaseTermService;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.LeaseAgreement;
+import com.itxinfei.apartment.model.entity.LeaseTerm;
+import com.itxinfei.apartment.web.app.service.LeaseTermService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;

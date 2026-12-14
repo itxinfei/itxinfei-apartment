@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.admin.service;
+package com.itxinfei.apartment.web.admin.service;
 
-import com.atguigu.lease.model.entity.LeaseAgreement;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementQueryVo;
-import com.atguigu.lease.web.admin.vo.agreement.AgreementVo;
+import com.itxinfei.apartment.model.entity.LeaseAgreement;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementQueryVo;
+import com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

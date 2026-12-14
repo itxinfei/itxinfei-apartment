@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
-import com.atguigu.lease.model.entity.ViewAppointment;
-import com.atguigu.lease.web.app.vo.appointment.AppointmentDetailVo;
-import com.atguigu.lease.web.app.vo.appointment.AppointmentItemVo;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.itxinfei.apartment.model.entity.ViewAppointment;
+import com.itxinfei.apartment.web.app.vo.appointment.AppointmentDetailVo;
+import com.itxinfei.apartment.web.app.vo.appointment.AppointmentItemVo;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 import java.util.List;
 

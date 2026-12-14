@@ -1,10 +1,10 @@
-package com.atguigu.lease.web.app.controller.login;
+package com.itxinfei.apartment.web.app.controller.login;
 
-import com.atguigu.lease.common.context.LoginUserContext;
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.web.app.service.LoginService;
-import com.atguigu.lease.web.app.vo.user.LoginVo;
-import com.atguigu.lease.web.app.vo.user.UserInfoVo;
+import com.itxinfei.apartment.common.context.LoginUserContext;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.web.app.service.LoginService;
+import com.itxinfei.apartment.web.app.vo.user.LoginVo;
+import com.itxinfei.apartment.web.app.vo.user.UserInfoVo;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;

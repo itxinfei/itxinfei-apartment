@@ -1,9 +1,9 @@
-package com.atguigu.lease.web.admin.controller.system;
+package com.itxinfei.apartment.web.admin.controller.system;
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.SystemPost;
-import com.atguigu.lease.model.enums.BaseStatus;
-import com.atguigu.lease.web.admin.service.SystemPostService;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.SystemPost;
+import com.itxinfei.apartment.model.enums.BaseStatus;
+import com.itxinfei.apartment.web.admin.service.SystemPostService;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;

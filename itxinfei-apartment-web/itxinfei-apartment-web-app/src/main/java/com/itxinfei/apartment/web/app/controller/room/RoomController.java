@@ -1,11 +1,11 @@
-package com.atguigu.lease.web.app.controller.room;
+package com.itxinfei.apartment.web.app.controller.room;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.web.app.service.RoomInfoService;
-import com.atguigu.lease.web.app.vo.room.RoomDetailVo;
-import com.atguigu.lease.web.app.vo.room.RoomItemVo;
-import com.atguigu.lease.web.app.vo.room.RoomQueryVo;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.web.app.service.RoomInfoService;
+import com.itxinfei.apartment.web.app.vo.room.RoomDetailVo;
+import com.itxinfei.apartment.web.app.vo.room.RoomItemVo;
+import com.itxinfei.apartment.web.app.vo.room.RoomQueryVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
 import io.swagger.v3.oas.annotations.Operation;

@@ -2,9 +2,9 @@
 <!DOCTYPE mapper
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
-<mapper namespace="com.atguigu.lease.web.admin.mapper.SystemUserMapper">
+<mapper namespace="com.itxinfei.apartment.web.admin.mapper.SystemUserMapper">
     <select id="systemUserPage"
-            resultType="com.atguigu.lease.web.admin.vo.system.user.SystemUserItemVo">
+            resultType="com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo">
         select su.id,
         username,
         su.name,

@@ -1,4 +1,4 @@
-package com.atguigu.lease.context;
+package com.itxinfei.apartment.context;
 
 /**
  * Created with IntelliJ IDEA.

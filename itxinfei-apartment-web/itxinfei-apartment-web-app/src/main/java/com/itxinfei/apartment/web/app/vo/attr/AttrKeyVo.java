@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.app.vo.attr;
+package com.itxinfei.apartment.web.app.vo.attr;
 
-import com.atguigu.lease.model.entity.AttrKey;
-import com.atguigu.lease.model.entity.AttrValue;
+import com.itxinfei.apartment.model.entity.AttrKey;
+import com.itxinfei.apartment.model.entity.AttrValue;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

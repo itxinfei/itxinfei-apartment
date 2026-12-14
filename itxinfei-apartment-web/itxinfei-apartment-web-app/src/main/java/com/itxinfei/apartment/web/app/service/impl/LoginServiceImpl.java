@@ -1,18 +1,18 @@
-package com.atguigu.lease.web.app.service.impl;
+package com.itxinfei.apartment.web.app.service.impl;
 
 
 import com.aliyun.dysmsapi20170525.Client;
 import com.aliyun.dysmsapi20170525.models.SendSmsRequest;
-import com.atguigu.lease.common.constant.RedisConstant;
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.common.utils.JwtUtil;
-import com.atguigu.lease.model.entity.UserInfo;
-import com.atguigu.lease.model.enums.BaseStatus;
-import com.atguigu.lease.web.app.service.LoginService;
-import com.atguigu.lease.web.app.service.UserInfoService;
-import com.atguigu.lease.web.app.vo.user.LoginVo;
-import com.atguigu.lease.web.app.vo.user.UserInfoVo;
+import com.itxinfei.apartment.common.constant.RedisConstant;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.common.utils.JwtUtil;
+import com.itxinfei.apartment.model.entity.UserInfo;
+import com.itxinfei.apartment.model.enums.BaseStatus;
+import com.itxinfei.apartment.web.app.service.LoginService;
+import com.itxinfei.apartment.web.app.service.UserInfoService;
+import com.itxinfei.apartment.web.app.vo.user.LoginVo;
+import com.itxinfei.apartment.web.app.vo.user.UserInfoVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.redis.core.RedisTemplate;

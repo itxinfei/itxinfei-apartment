@@ -1,25 +1,25 @@
-package com.atguigu.lease.web.admin.service.impl;
+package com.itxinfei.apartment.web.admin.service.impl;
 
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.model.entity.*;
-import com.atguigu.lease.model.enums.ItemType;
-import com.atguigu.lease.web.admin.mapper.ApartmentFacilityMapper;
-import com.atguigu.lease.web.admin.mapper.ApartmentFeeValueMapper;
-import com.atguigu.lease.web.admin.mapper.ApartmentInfoMapper;
-import com.atguigu.lease.web.admin.mapper.ApartmentLabelMapper;
-import com.atguigu.lease.web.admin.service.*;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentDetailVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentItemVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentQueryVo;
-import com.atguigu.lease.web.admin.vo.apartment.ApartmentSubmitVo;
-import com.atguigu.lease.web.admin.vo.fee.FeeValueVo;
-import com.atguigu.lease.web.admin.vo.graph.GraphVo;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.model.entity.*;
+import com.itxinfei.apartment.model.enums.ItemType;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentFacilityMapper;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentFeeValueMapper;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentInfoMapper;
+import com.itxinfei.apartment.web.admin.mapper.ApartmentLabelMapper;
+import com.itxinfei.apartment.web.admin.service.*;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentDetailVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentItemVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentQueryVo;
+import com.itxinfei.apartment.web.admin.vo.apartment.ApartmentSubmitVo;
+import com.itxinfei.apartment.web.admin.vo.fee.FeeValueVo;
+import com.itxinfei.apartment.web.admin.vo.graph.GraphVo;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.core.toolkit.support.SFunction;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
-import com.baomidou.mybatisplus.extension.service.impl.ServiceImpl;
+import com.baomidou.mybatisplus.spring.service.IService;
+import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import kotlin.Result;
 import kotlin.jvm.internal.Lambda;
 import org.springframework.beans.BeanUtils;
@@ -149,7 +149,7 @@ public class ApartmentInfoServiceImpl extends ServiceImpl<ApartmentInfoMapper, A
 
     /**
     * @Param: [id]
-    * @return: com.atguigu.lease.web.admin.vo.apartment.ApartmentDetailVo
+    * @return: com.itxinfei.apartment.web.admin.vo.apartment.ApartmentDetailVo
     * @Author: simonf
     * @Date: 2024/1/23
     */

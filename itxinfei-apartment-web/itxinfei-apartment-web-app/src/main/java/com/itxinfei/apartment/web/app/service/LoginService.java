@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.app.service;
+package com.itxinfei.apartment.web.app.service;
 
-import com.atguigu.lease.web.app.vo.user.LoginVo;
-import com.atguigu.lease.web.app.vo.user.UserInfoVo;
+import com.itxinfei.apartment.web.app.vo.user.LoginVo;
+import com.itxinfei.apartment.web.app.vo.user.UserInfoVo;
 
 public interface LoginService {
 

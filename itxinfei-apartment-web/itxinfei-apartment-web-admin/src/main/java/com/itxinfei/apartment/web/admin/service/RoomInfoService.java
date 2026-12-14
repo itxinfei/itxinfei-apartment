@@ -1,13 +1,13 @@
-package com.atguigu.lease.web.admin.service;
+package com.itxinfei.apartment.web.admin.service;
 
-import com.atguigu.lease.model.entity.RoomInfo;
-import com.atguigu.lease.web.admin.vo.room.RoomDetailVo;
-import com.atguigu.lease.web.admin.vo.room.RoomItemVo;
-import com.atguigu.lease.web.admin.vo.room.RoomQueryVo;
-import com.atguigu.lease.web.admin.vo.room.RoomSubmitVo;
+import com.itxinfei.apartment.model.entity.RoomInfo;
+import com.itxinfei.apartment.web.admin.vo.room.RoomDetailVo;
+import com.itxinfei.apartment.web.admin.vo.room.RoomItemVo;
+import com.itxinfei.apartment.web.admin.vo.room.RoomQueryVo;
+import com.itxinfei.apartment.web.admin.vo.room.RoomSubmitVo;
 import com.baomidou.mybatisplus.core.metadata.IPage;
 import com.baomidou.mybatisplus.extension.plugins.pagination.Page;
-import com.baomidou.mybatisplus.extension.service.IService;
+import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
 * @author liubo

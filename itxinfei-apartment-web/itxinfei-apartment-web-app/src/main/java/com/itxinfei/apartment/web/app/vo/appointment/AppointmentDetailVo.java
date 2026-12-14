@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.app.vo.appointment;
+package com.itxinfei.apartment.web.app.vo.appointment;
 
-import com.atguigu.lease.model.entity.ViewAppointment;
-import com.atguigu.lease.web.app.vo.apartment.ApartmentItemVo;
+import com.itxinfei.apartment.model.entity.ViewAppointment;
+import com.itxinfei.apartment.web.app.vo.apartment.ApartmentItemVo;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

@@ -1,7 +1,7 @@
-package com.atguigu.lease.web.app.custom.config;
+package com.itxinfei.apartment.web.app.custom.config;
 
-import com.atguigu.lease.web.app.custom.converter.StringToBaseEnumConverterFactory;
-import com.atguigu.lease.web.app.custom.interceptor.AuthenticationInterceptor;
+import com.itxinfei.apartment.web.app.custom.converter.StringToBaseEnumConverterFactory;
+import com.itxinfei.apartment.web.app.custom.interceptor.AuthenticationInterceptor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Configuration;

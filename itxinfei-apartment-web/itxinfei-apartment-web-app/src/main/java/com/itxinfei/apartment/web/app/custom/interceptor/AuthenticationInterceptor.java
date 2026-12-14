@@ -1,10 +1,10 @@
-package com.atguigu.lease.web.app.custom.interceptor;
+package com.itxinfei.apartment.web.app.custom.interceptor;
 
-import com.atguigu.lease.common.context.LoginUser;
-import com.atguigu.lease.common.context.LoginUserContext;
-import com.atguigu.lease.common.exception.LeaseException;
-import com.atguigu.lease.common.result.ResultCodeEnum;
-import com.atguigu.lease.common.utils.JwtUtil;
+import com.itxinfei.apartment.common.context.LoginUser;
+import com.itxinfei.apartment.common.context.LoginUserContext;
+import com.itxinfei.apartment.common.exception.LeaseException;
+import com.itxinfei.apartment.common.result.ResultCodeEnum;
+import com.itxinfei.apartment.common.utils.JwtUtil;
 import io.jsonwebtoken.Claims;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

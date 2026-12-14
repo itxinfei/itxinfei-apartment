@@ -1,8 +1,8 @@
-package com.atguigu.lease.web.app.vo.fee;
+package com.itxinfei.apartment.web.app.vo.fee;
 
 
-import com.atguigu.lease.model.entity.FeeKey;
-import com.atguigu.lease.model.entity.FeeValue;
+import com.itxinfei.apartment.model.entity.FeeKey;
+import com.itxinfei.apartment.model.entity.FeeValue;
 import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 

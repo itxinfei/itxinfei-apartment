@@ -1,13 +1,13 @@
-package com.atguigu.lease.web.app.controller.agreement;
+package com.itxinfei.apartment.web.app.controller.agreement;
 
 
-import com.atguigu.lease.common.context.LoginUserContext;
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.LeaseAgreement;
-import com.atguigu.lease.model.enums.LeaseStatus;
-import com.atguigu.lease.web.app.service.LeaseAgreementService;
-import com.atguigu.lease.web.app.vo.agreement.AgreementDetailVo;
-import com.atguigu.lease.web.app.vo.agreement.AgreementItemVo;
+import com.itxinfei.apartment.common.context.LoginUserContext;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.LeaseAgreement;
+import com.itxinfei.apartment.model.enums.LeaseStatus;
+import com.itxinfei.apartment.web.app.service.LeaseAgreementService;
+import com.itxinfei.apartment.web.app.vo.agreement.AgreementDetailVo;
+import com.itxinfei.apartment.web.app.vo.agreement.AgreementItemVo;
 import com.baomidou.mybatisplus.core.conditions.update.LambdaUpdateWrapper;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;

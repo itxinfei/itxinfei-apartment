@@ -1,4 +1,4 @@
-package com.atguigu.lease.web.admin.custom.config;
+package com.itxinfei.apartment.web.admin.custom.config;
 
 import io.swagger.v3.oas.models.Components;
 import io.swagger.v3.oas.models.OpenAPI;

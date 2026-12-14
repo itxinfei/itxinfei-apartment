@@ -1,10 +1,10 @@
-package com.atguigu.lease.web.admin.controller.apartment;
+package com.itxinfei.apartment.web.admin.controller.apartment;
 
 
-import com.atguigu.lease.common.result.Result;
-import com.atguigu.lease.model.entity.LabelInfo;
-import com.atguigu.lease.model.enums.ItemType;
-import com.atguigu.lease.web.admin.service.LabelInfoService;
+import com.itxinfei.apartment.common.result.Result;
+import com.itxinfei.apartment.model.entity.LabelInfo;
+import com.itxinfei.apartment.model.enums.ItemType;
+import com.itxinfei.apartment.web.admin.service.LabelInfoService;
 import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
