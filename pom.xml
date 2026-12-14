@@ -4,34 +4,35 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>com.simonf</groupId>
-    <artifactId>lease</artifactId>
+    <groupId>com.itxinfei</groupId>
+    <artifactId>itxinfei-apartment</artifactId>
     <packaging>pom</packaging>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0.0</version>
     <modules>
-        <module>lease-common</module>
-        <module>lease-web</module>
-        <module>lease-web/lease-web-admin</module>
-        <module>lease-web/lease-web-app</module>
-        <module>lease-model</module>
+        <module>itxinfei-apartment-common</module>
+        <module>itxinfei-apartment-web</module>
+        <module>itxinfei-apartment-web/itxinfei-apartment-web-admin</module>
+        <module>itxinfei-apartment-web/itxinfei-apartment-web-app</module>
+        <module>itxinfei-apartment-model</module>
     </modules>
 
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>3.0.5</version>
+        <version>4.0.10</version>
+        <relativePath/>
     </parent>
 
     <properties>
-        <maven.compiler.source>17</maven.compiler.source>
-        <maven.compiler.target>17</maven.compiler.target>
+        <maven.compiler.source>25</maven.compiler.source>
+        <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <mybatis-plus.version>3.5.3.1</mybatis-plus.version>
+        <mybatis-plus.version>3.5.18.1</mybatis-plus.version>
         <swagger.version>2.9.2</swagger.version>
-        <jwt.version>0.11.2</jwt.version>
+        <jwt.version>0.13.0</jwt.version>
         <easycaptcha.version>1.6.2</easycaptcha.version>
         <minio.version>8.2.0</minio.version>
-        <knife4j.version>4.1.0</knife4j.version>
+        <knife4j.version>4.5.0</knife4j.version>
         <aliyun.sms.version>2.0.23</aliyun.sms.version>
     </properties>
 
@@ -42,7 +43,7 @@
             <!--官方文档：https://baomidou.com/pages/bab2db/ -->
             <dependency>
                 <groupId>com.baomidou</groupId>
-                <artifactId>mybatis-plus-boot-starter</artifactId>
+                <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
                 <version>${mybatis-plus.version}</version>
             </dependency>
 
