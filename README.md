@@ -1,6 +1,23 @@
 
 
 
+# 心飞公寓（itxinfei-apartment）
+
+<p>
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/star.svg?theme=gvp" alt="star" /></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/members"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/fork.svg?theme=gvp" alt="fork" /></a>
+</p>
+
+定位：一套公寓租赁平台，包含面向用户的移动端（找房、看房预约、租约管理）与后台管理系统，前后端分离架构。
+
+### 痛点与解法
+
+| 你关心的 | 这套怎么解 |
+|---|---|
+| 找房、预约、租约分散，用户体验割裂 | 移动端把看房预约到租约管理收进一条链路 |
+| 房源、租赁、用户管理分散 | 后台统一管理房源、订单与用户，前后端分离 |
+| 接口与数据库设计靠口头约定 | 文档给出后台 / 移动端接口定义与库表设计 |
+
 # 1. 项目概述
 
 ## 1.1 项目业务概述
@@ -714,6 +731,30 @@
     - 表单所需接口
         - `根据房间ID查询可选支付方式列表`
         - `根据房间ID查询可选租期列表`
+
+## 关键数字
+
+以下来自上文业务概述与技术概述，是工程结构统计，不是性能压测数据：
+
+- **2 端**：移动端（用户找房 / 看房 / 租约）与后台管理系统（房源 / 租赁 / 用户管理）
+- **7 个租约状态**：签约待确认、已签约、已取消、已到期、退租待确认、已退租、续约待确认
+- **前后端分离**：前端 VUE3，后端 Spring Boot + Spring MVC + MyBatis / MyBatis-Plus
+- 文档含**后台接口定义**与**移动端接口定义**两套完整章节
+
+## 启动命令
+
+工程前后端分离，按后端 → 前端顺序启动：
+
+```bash
+# 后端：Spring Boot 多模块工程（itxinfei-apartment-common / admin 等），根目录 mvn 构建
+mvn clean install
+# 启动后台管理服务端；前端 itxinfei-apartment-admin 执行 npm install && npm run dev
+```
+
+## 边界
+
+- 这是公寓租赁平台的学习 / 二次开发工程，移动端体验地址为课程演示服务，不代表生产可用性。
+- 未做生产级压测与安全审计，接真实房源与支付前请自行补齐验证。
 
 ## License
 
