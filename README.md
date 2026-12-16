@@ -30,7 +30,7 @@
 
 ### 1.1.1 移动端
 
-移动端的线上体验地址为：http://139.198.127.41:8002，其主要业务功能如下图所示
+移动端的线上体验地址为：https://itxinfei-apartment.pages.dev/demo/app/，其主要业务功能如下图所示
 
 ![](docs/images/移动端-业务功能.drawio.svg)
 
@@ -54,7 +54,7 @@
 
 ### 1.1.2 后台管理系统
 
-后台管理系统的线上体验地址为：http://139.198.127.41:8001，主要业务功能如下图所示
+后台管理系统的线上体验地址为：https://itxinfei-apartment.pages.dev/demo/admin/，主要业务功能如下图所示
 
 ![](docs/images/后台-业务功能.drawio.svg)
 
