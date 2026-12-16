@@ -23,7 +23,7 @@ export default defineConfig(({ mode }) => {
     plugins: [
       vue(),
       vueJsx(),
-      mockDevServerPlugin(),
+            mockDevServerPlugin(),
       // vant 组件自动按需引入
       Components({
         resolvers: [VantResolver()]

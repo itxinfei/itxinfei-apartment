@@ -24,9 +24,9 @@ export default defineConfig((config) => {
         symbolId: 'icon-[dir]-[name]',
       }),
       // * vite 可以使用 jsx/tsx 语法
-      vueJsx(),
-      // * name 可以写在 script 标签上
+            // * name 可以写在 script 标签上
       VueSetupExtend(),
+      vueJsx(),
       // * vite-svg-loader支持，可以直接引入svg图标当作组件使用
       svgLoader(),
     ],
@@ -39,7 +39,7 @@ export default defineConfig((config) => {
       preprocessorOptions: {
         scss: {
           javascriptEnabled: true,
-          additionalData: '@import "./src/styles/variable.scss";',
+          additionalData: '@import "@/styles/variable.scss";',
         },
       },
     },
