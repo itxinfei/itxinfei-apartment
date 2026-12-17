@@ -35,6 +35,9 @@ import java.util.logging.Logger;
 @Service
 public class RoomInfoServiceImpl extends ServiceImpl<RoomInfoMapper, RoomInfo>
         implements RoomInfoService {
+
+    private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(RoomInfoServiceImpl.class);
+
     @Autowired
     private GraphInfoService graphInfoService;
     @Autowired
@@ -84,7 +87,7 @@ public class RoomInfoServiceImpl extends ServiceImpl<RoomInfoMapper, RoomInfo>
             leaseAgreementQueryWrapper.in(LeaseAgreement::getStatus, LeaseStatus.SIGNED,LeaseStatus.WITHDRAWING);
             List<LeaseAgreement> list = leaseAgreementService.list(leaseAgreementQueryWrapper);
             //3.如果租约还有且状态为(2,5)抛异常
-            System.out.println(list+"这是租约相关对象");
+            log.info("这是租约相关对象:{}", list);
             if (!list.isEmpty()) {
                 throw new LeaseException(ResultCodeEnum.DELETE_ERROR);
             }

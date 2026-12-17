@@ -13,6 +13,7 @@ import java.util.UUID;
 
 @Service
 public class FileServiceImpl implements FileService {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(FileServiceImpl.class);
     @Autowired
     private MinioProperties properties;
 
@@ -39,7 +40,7 @@ public class FileServiceImpl implements FileService {
             return String.join("/", properties.getEndpoint(), properties.getBucketName(), filename);
 
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("文件上传MinIO失败", e);
         }
         return null;
     }
