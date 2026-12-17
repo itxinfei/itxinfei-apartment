@@ -1,14 +1,54 @@
 
 
 
-# 心飞公寓（itxinfei-apartment）
+<p align="center"><img src="docs/brand/banner.png" alt="ITXINFEI APARTMENT" width="100%"/></p>
 
-> 官网：<https://itxinfei-apartment.pages.dev/> ｜ 演示：<https://itxinfei-apartment.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-apartment> · <https://github.com/itxinfei/itxinfei-apartment>
+<h1 align="center">心飞公寓 · 公寓租赁与管家管理平台</h1>
 
-<p>
-  <a href="https://gitee.com/itxinfei/itxinfei-apartment/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/star.svg?theme=gvp" alt="star" /></a>
-  <a href="https://gitee.com/itxinfei/itxinfei-apartment/members"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/fork.svg?theme=gvp" alt="fork" /></a>
+<p align="center">
+  <b>租客移动端找房 / 看房 / 租约全链路 · 运营后台房源租赁用户统一管理 · 管家端移动作业</b><br/>
+  5 个 Maven 模块、302 个 Java 文件、82 个前端页面、3 个演示端；Spring Boot 4.0.10 + JDK 25 + MyBatis-Plus 3.5.18.1
 </p>
+
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-apartment/"><b>🌐 官网首页</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/app/"><b>📱 租客端演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
+</p>
+
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-apartment.pages.dev/"><b>🌐 官网首页</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/app/"><b>📱 租客端演示</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-apartment" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/releases">Releases</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/members"><img src="https://gitee.com/itxinfei/itxinfei-apartment/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img alt="JDK" src="https://img.shields.io/badge/JDK-25-brightgreen">
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-4.0.10-blueviolet">
+  <img alt="MyBatis-Plus" src="https://img.shields.io/badge/MyBatis%20Plus-3.5.18.1-green">
+  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
+</p>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不连接真实后端与支付；访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），运营后台 / 租客端 / 管家端均为 <code>admin / demo123456</code>，已预填，点登录即可进入。完整后端部署见「启动命令」。GitHub Pages 为备用镜像。</sub></p>
+
+---
 
 定位：一套公寓租赁平台，包含面向用户的移动端（找房、看房预约、租约管理）与后台管理系统，前后端分离架构。
 
@@ -736,11 +776,13 @@
 
 ## 关键数字
 
-以下来自上文业务概述与技术概述，是工程结构统计，不是性能压测数据：
+以下来自仓库源码、`lease.sql` 与上文业务概述，是工程结构统计，不是性能压测数据：
 
-- **2 端**：移动端（用户找房 / 看房 / 租约）与后台管理系统（房源 / 租赁 / 用户管理）
+- **3 个演示端**：运营后台（房源 / 租赁 / 用户管理）、租客端（找房 / 看房 / 租约）、管家端（移动作业）
+- **5 个 Maven 模块**：common / model / web，以及 web 下的 web-admin、web-app 两个子模块；另有 admin、house-h5 两个独立 Vue3 前端工程
+- **302 个 Java 文件、82 个 Vue 页面、28 张数据表**（`lease.sql`）
 - **7 个租约状态**：签约待确认、已签约、已取消、已到期、退租待确认、已退租、续约待确认
-- **前后端分离**：前端 VUE3，后端 Spring Boot + Spring MVC + MyBatis / MyBatis-Plus
+- **前后端分离**：前端 Vue 3.5 + Element Plus + Pinia，后端 Spring Boot 4.0.10 + JDK 25 + Spring MVC + MyBatis-Plus 3.5.18.1
 - 文档含**后台接口定义**与**移动端接口定义**两套完整章节
 
 ## 启动命令
