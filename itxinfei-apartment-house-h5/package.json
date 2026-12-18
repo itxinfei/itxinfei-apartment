@@ -14,6 +14,8 @@
     "node": ">= 16"
   },
   "scripts": {
+    "ui:check": "node scripts/ui-style.mjs",
+    "ui:baseline": "node scripts/ui-style.mjs --update-baseline",
     "dev": "vite",
     "preview": "vite preview",
     "build": "vite build",
@@ -55,8 +57,13 @@
     "mockjs": "^1.1.0",
     "npm-run-all": "^4.1.5",
     "postcss": "^8.4.21",
+    "postcss-html": "^2.0.1",
+    "postcss-less": "^9.0.0",
+    "postcss-scss": "^4.0.9",
     "prettier": "^2.7.1",
     "standard-version": "^9.5.0",
+    "stylelint": "^16.26.1",
+    "stylelint-declaration-strict-value": "^1.13.0",
     "tailwindcss": "^3.3.2",
     "typescript": "6.0.3",
     "unplugin-vue-components": "^0.22.12",
