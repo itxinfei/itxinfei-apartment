@@ -1,18 +1,15 @@
+<p align="center"><img src="docs/brand/banner.png" alt="心飞公寓 · ITXINFEI APARTMENT" width="100%"/></p>
 
-
-
-<p align="center"><img src="docs/brand/banner.png" alt="ITXINFEI APARTMENT" width="100%"/></p>
-
-<h1 align="center">心飞公寓 · 公寓租赁与管家管理平台</h1>
+<h1 align="center">心飞公寓</h1>
 
 <p align="center">
-  <b>租客移动端找房 / 看房 / 租约全链路 · 运营后台房源租赁用户统一管理 · 管家端移动作业</b><br/>
-  5 个 Maven 模块、302 个 Java 文件、82 个前端页面、3 个演示端；Spring Boot 4.0.10 + JDK 25 + MyBatis-Plus 3.5.18.1
+  <b>公寓租赁与管家管理平台：租客移动端找房 / 看房 / 租约全链路，运营后台统一管理房源、租赁与用户，管家端移动作业</b><br/>
+  5 个 Maven 模块（web 下 admin / app 两个启动服务）+ 运营后台 Vue3 与租客 H5 两个前端，Spring Boot 4.0.10 + JDK 25 + MyBatis-Plus 3.5.18.1
 </p>
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-apartment/"><b>🌐 官网首页</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-apartment/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-apartment/demo/admin/"><b>🖥 运营后台演示</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-apartment/demo/app/"><b>📱 租客端演示</b></a> ·
   <a href="https://itxinfei.github.io/itxinfei-apartment/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
@@ -20,7 +17,7 @@
 
 <p align="center">
   <b>Cloudflare</b>　
-  <a href="https://itxinfei-apartment.pages.dev/"><b>🌐 官网首页</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/"><b>🌐 官网</b></a> ·
   <a href="https://itxinfei-apartment.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
   <a href="https://itxinfei-apartment.pages.dev/demo/app/"><b>📱 租客端演示</b></a> ·
   <a href="https://itxinfei-apartment.pages.dev/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
@@ -29,7 +26,7 @@
 <p align="center">
   <a href="https://gitee.com/itxinfei/itxinfei-apartment" target="_blank">Gitee</a> ·
   <a href="https://github.com/itxinfei/itxinfei-apartment" target="_blank">GitHub</a> ·
-  <a href="https://gitee.com/itxinfei/itxinfei-apartment/releases">Releases</a>
+  <a href="https://gitee.com/itxinfei/itxinfei-apartment/releases">版本发布</a>
 </p>
 
 <p align="center">
@@ -38,810 +35,319 @@
 </p>
 
 <p align="center">
-  <img alt="JDK" src="https://img.shields.io/badge/JDK-25-brightgreen">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-4.0.10-blueviolet">
-  <img alt="MyBatis-Plus" src="https://img.shields.io/badge/MyBatis%20Plus-3.5.18.1-green">
-  <img alt="License" src="https://img.shields.io/badge/license-GPL--3.0-blue">
+  <img src="https://img.shields.io/badge/JDK-25-brightgreen" alt="Java 25"/>
+  <img src="https://img.shields.io/badge/Spring%20Boot-4.0.10-blueviolet" alt="Spring Boot 4.0.10"/>
+  <img src="https://img.shields.io/badge/MyBatis%20Plus-3.5.18.1-green" alt="MyBatis-Plus 3.5.18.1"/>
+  <img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="License GPL-3.0"/>
 </p>
 
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
 
-<p align="center"><sub>演示站为静态 mock 数据，不连接真实后端与支付；访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），运营后台 / 租客端 / 管家端均为 <code>admin / demo123456</code>，已预填，点登录即可进入。完整后端部署见「启动命令」。GitHub Pages 为备用镜像。</sub></p>
+<p align="center"><sub>演示站为静态 mock 数据，不连接真实后端与支付；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），运营后台 / 租客端 / 管家端均为 <code>admin / demo123456</code> 已预填，点登录即可进入。完整后端需按「启动」本地部署。GitHub Pages 为备用镜像。</sub></p>
 
 ---
 
-定位：一套公寓租赁平台，包含面向用户的移动端（找房、看房预约、租约管理）与后台管理系统，前后端分离架构。
+## 60 秒看懂
 
-### 痛点与解法
+公寓租赁的核心链路是「找房 → 看房预约 → 签约 → 续约 / 退租」，租约在签约、已签约、已取消、已到期、退租待确认、已退租、续约待确认 7 个状态间流转。这套工程把租客移动端、运营后台和管家作业拆成清晰的前后端分离结构：后端按 common / model / web（admin、app 两个启动服务）组织，前端分别是 Element Plus 运营后台与 Vant 租客 H5，数据落 MySQL，缓存用 Redis，房源图片存 MinIO，接口文档用 Knife4j。
 
-| 你关心的 | 这套怎么解 |
-|---|---|
-| 找房、预约、租约分散，用户体验割裂 | 移动端把看房预约到租约管理收进一条链路 |
-| 房源、租赁、用户管理分散 | 后台统一管理房源、订单与用户，前后端分离 |
-| 接口与数据库设计靠口头约定 | 文档给出后台 / 移动端接口定义与库表设计 |
+| 你关心的事 | 心飞公寓怎么处理 |
+| --- | --- |
+| 找房、预约、租约分散，用户体验割裂 | 租客 H5 把房源检索、看房预约、租约管理、浏览历史收进一条链路 |
+| 房源、租赁、用户管理分散 | 运营后台统一管理公寓 / 房间 / 属性 / 预约 / 租约 / 用户 / 岗位 |
+| 租约状态多、流转容易乱 | 明确 7 个租约状态与签约、续约、退租流程，配套状态流转图 |
+| 接口与数据库设计靠口头约定 | 仓库附带后台 / 移动端两套接口定义、28 张表的 `lease.sql` 与大量 drawio 设计图 |
+| 房源图片需要对象存储 | MinIO 自建对象存储，兼容 S3 协议 |
+| 想先看三端界面又不想起后端 | `docs/demo/` 静态 mock（运营后台 / 租客端 / 管家端），访问码 `itxinfei` |
 
-# 1. 项目概述
+> 这是一套**公寓租赁教学与二次开发工程**，不是开箱即用的生产长租平台；`docs/demo/` 为静态演示，真实租约、支付与短信需后端部署后接入，见文末[边界](#边界)。
 
-## 1.1 项目业务概述
+---
 
-心飞公寓是一个公寓租赁平台项目，包含**移动端**和**后台管理系统**，其中移动端面向广大用户，提供找房、看房预约、租约管理等功能，后台管理系统面向管理员，提供公寓（房源）管理、租赁管理、用户管理等功能。下面分别介绍两端的具体业务功能。
+## 三条主线
 
-![](docs/images/项目示意图.drawio.png)
+```text
+租客主线   找房(house-h5，高德地图/筛选) → 房间/公寓详情 → 看房预约 → 签约 → 续约/退租 → 浏览历史
 
-### 1.1.1 移动端
+运营主线   admin 后台 → 公寓/房间/属性/标签/配套/杂费 → 看房预约 → 租约状态 → 租客与系统用户/岗位
 
-移动端的线上体验地址为：https://itxinfei-apartment.pages.dev/demo/app/，其主要业务功能如下图所示
+工程主线   common(工具/返回体) + model(实体/DTO) + web-admin(8080) + web-app → MySQL + Redis + MinIO + Knife4j
+```
 
-![](docs/images/移动端-业务功能.drawio.svg)
+以上是模块职责与调用关系的梳理。租约状态机、预约并发、图片上传与登录鉴权等运行时行为未在完整环境验证，见文末[边界](#边界)。
 
-各功能模块具体内容如下
-
-- **房源检索**
-
-  用户可以使用这个功能来搜索和检索符合其需求的房源。他们可以根据不同的条件，如地理位置、租金范围、支付方式等，快速找到适合的房源。
-
-- **看房预约管理**
-
-  用户可以通过这个功能预约看房。他们可以选择合适的时间，预约在特定的公寓进行实地看房，以便更好地了解房源的情况和环境。
-
-- **租约管理**
-
-  这个功能允许用户查看和管理他们的租约信息。他们可以在移动端查看租约合同，以及提交租约终止或延长的请求。
-
-- **房源浏览历史**
-
-  用户可以在这里查看他们曾经浏览过的房源历史记录。这个功能可以帮助用户追踪之前感兴趣的房源，方便他们重新查看或做出决策。
-
-### 1.1.2 后台管理系统
-
-后台管理系统的线上体验地址为：https://itxinfei-apartment.pages.dev/demo/admin/，主要业务功能如下图所示
-
-![](docs/images/后台-业务功能.drawio.svg)
-
-各功能模块具体内容如下
-
-- **公寓信息管理**
-
-  这个模块负责管理所有公寓的基本信息，包括公寓名称、地址、联系方式等。管理员可以在这里添加、编辑、删除公寓信息。
-
-- **房间信息管理**
-
-  该模块负责管理每个公寓内各个房间的详细信息，包括房间号、户型、面积、租金等。管理员可以在这里进行房间信息的添加、编辑和删除。
-
-- **公寓/房间属性管理**
-
-  这个模块允许管理员定义公寓和房间的各种属性，比如公寓和房间的配套设施，方便管理员在维护公寓信息和房间信息时进行选择。
-
-- **看房预约管理**
-
-  该模块用于管理用户的看房预约请求。用户可以在移动端提交看房预约，管理员可以在后台管理系统中查看和处理这些请求，以方便安排人员接待用户。
-
-- **租约管理**
-
-  这个模块用于管理租约的创建、修改和终止。管理员可以在这里生成租约合同，并发送给用户签约。
-
-- **后台系统用户管理**
-
-  该模块用于管理后台系统的用户账户信息，管理员可以创建、编辑、删除、禁用账户信息。
-
-- **移动端用户管理**
-
-  这个模块负责管理移动端用户的信息。管理员可以查看用户信息，处理账户相关问题。
-
-### 1.1.3 核心业务流程
-
-本项目的核心业务流程为签约、续约、退租，具体流程如下图所示
-
-<img src="docs/images/核心业务流程图.drawio.svg" style="zoom:40%;" />
-
-在上述的业务流程中，会涉及到租约状态的多次变化，下面详细介绍一下租约状态。租约共有7个状态，分别是`签约待确认`、`已签约`、`已取消`、`已到期`、`退租待确认`、`已退租`、`续约待确认`，以下是这些状态的变化流程。
-
-![租约状态变化流程.drawio](docs/images/租约状态变化流程.drawio.svg)
-
-## 1.2 项目技术概述
-
-本项目的技术架构如下图所示。
-
-<img src="docs/images/技术架构.drawio.svg" style="zoom:50%;" />
-
-项目采用前后端分离的模式，下面介绍各模块用到的技术。
-
-- **前端**
-
-    - 框架：VUE3
-
-- **后端**
-
-    - 框架：Spring Boot
-
-    - 数据库访问：MyBatis、MyBatis Plus
-
-      > MyBatis-Plus（简称 MP）是一个MyBatis的增强工具，在 MyBatis 的基础上只做增强不做改变，为简化开发、提高效率而生。
-
-    - Web：Spring MVC
-
-- **数据存储**
-    - 关系型数据库：MySQL
-
-    - 缓存：Redis
-
-    - 对象存储：MinIO
-
-      > **对象存储**是用于存储非结构化数据的数据存储架构，它将一个数据单元称为一个对象，每个对象都包含数据本身、元数据（描述数据的信息）和一个唯一标识符（通常是一个URL地址）。
-      >
-      > 在2001年，亚马逊推出了Simple Storage Service（简称S3），这是第一个商业化的、面向互联网的对象存储服务。随后国内众多云服务厂商也都推出了自己的对象存储服务，例如阿里云的OSS，华为云的OBS，百度云的BOS等等。
-      >
-      > **MinIO**是一个开源的对象存储方案，兼容亚马逊S3协议。
-      >
-      > 对于对象存储，我们可以选择直接购买各大云厂商提供的服务，也可以选择使用开源的服务，自行安装和维护。本项目采用开源的对象存储Minio来存储图片信息。
-
-- **部署**
-
-    - 前端服务器：Nginx
-
-# 2. 项目开发流程
-
-前后端分离项目的完整开发流程如下
-
-**第一步**
-
-由产品经理负责分析市场、用户需求，并将其转化为详细的产品需求。然后创建初步的产品原型，以便更好地理解和传达产品的设计和功能。
-
-> 原型通常指的是产品、系统或概念的初步版本或样品，旨在展示设计概念、功能、外观或其他关键特征。
-
-**第二步**
-
-由UI设计师基于产品需求和初步原型，设计用户界面的外观和交互，得到高保真的原型。高保真原型可能包含更具体的设计元素，如颜色、字体、布局等。
-
-**第三步**
-
-由架构师根据高保真原型，规划软件系统的整体结构和组件。他们会设计数据库架构和定义接口，输出API文档，以便开发团队进行后续工作。
-
-> API文档是关于接口的详细说明文档，其会包含接口所提供的功能，所需参数、返回值、错误处理等细节。接口文档的目的是为开发人员、集成人员以及其他利益相关者提供清晰的指导，以便他们能够正确地使用和集成接口。
->
-> ![](docs/images/Knife4j示意图.png)
-
-**第四步**
-
-前后端开发工程师根据API文档，分别开发前端和后端的业务逻辑和功能。前端工程师负责构建用户交互界面，而后端工程师负责数据处理逻辑和数据存储。
-
-**第五步**
-
-测试工程师进行各种测试，以确保软件的质量和稳定性。
-
-**第六步**
-
-运维工程师负责配置、部署和维护应用程序的生产环境，确保应用程序能够正常运行并具备良好的性能和可用性。
-
-# 3. 项目原型
-
-目前市面上有很多功能强大的原型设计工具，常用的有[墨刀](https://modao.cc/)，[Figma](https://www.figma.com/)等，这些工具设计出的原型美观且具备交互逻辑。以下是本项目的原型（当做原型看吧\^_\^）。
-
-**移动端**地址：[点击访问](https://modao.cc/proto/yaPxwdkwrvtlaepAbqZzO/sharing?view_mode=device&screen=rbpTgNkz0plpyCNJi&canvasId=rcTgNntk14ENgkLr #租赁平台APP-分享)
-
-**后台管理系统**地址：[点击访问](https://modao.cc/proto/jyri5tlrvvh6dn3SWyLBQ/sharing?view_mode=device&screen=rbpTgTi9axnREyQVW&canvasId=rcTgTi9ay8uTGyt0 #租赁平台后台管理-分享)
-
-# 4. 数据库设计
-
-## 4.1 数据库设计理论
-
-### 4.1.1 数据库模型
-
-数据库设计中最常采用的模型为**实体（Entity）关系（Relationship）模型**，简称ER模型。其核心思想是将现实世界中的复杂数据表示为一组实体，并描述这些实体之间的关系。
-
-- **实体**通常对应现实世界中的一个**对象**，例如：学生、班级、教师、课程。
-
-- 每个实体都包含一组**属性**，这些属性用于描述实体，例如学生实体包含姓名、年龄、性别等属性。
-- **关系**用于描述各实体之间的联系，例如学生和班级之间存在从属关系。
-
-其中**关系**可分为**一对一**、**一对多**、**多对多**三种，例如学生和班级之间的关系为**一对多**、学生和课程之间的关系为**多对多**。
-
-实体关系模型通常使用实体关系图（ER diagram）进行表示。下图是一个简易的选课系统的实体关系图，其中方框代表实体，方框之间的连线则代表实体间的关系，连线两端的不同符号用于表示一对一、一对多、多对多的关系。
-
-<img src="docs/images/ER图示例.drawio.svg" alt="ER图示例.drawio" style="zoom:85%;" />
-
-符号说明如下：
-
-|                符号                |   说明   |
-| :--------------------------------: | :------: |
-|  ![](docs/images/ER符号-零.drawio.svg)  | 表示0个  |
-| ![](docs/images/ER图符号-一.drawio.svg) | 表示1个  |
-| ![](docs/images/ER图符号-多.drawio.svg) | 表示多个 |
-
-上述符号通常是两个**成对**使用，其分别表示**最小值**和**最大值**。例如上述ER图中的**班级**和**学生**之间的连线，**班级**一侧的符号表示**一**（最小值和最大值都是一），**学生**一侧的符号表示**多**（最小值是一，最大值是多），其表达的含义就是班级和学生之间的关系为**一对多**，一个学生只对应一个班级，而一个班级会对应多个学生（且至少对应一个学生）。
-
-### 4.1.2 数据库设计流程
-
-传统的数据库设计流程分为三个阶段，分别是概念模型设计阶段、逻辑模型设计阶段和物理模型设计阶段。三个阶段由粗略到详细，由抽象到具体。
-
-#### 4.1.2.1 概念模型设计
-
-概念模型是一个粗略的初步设计，其只关注实体和关系，不体现最终建表所需的各种细节信息（例如实体的属性）。下图便是一个典型的简易**选课系统**数据库的概念模型。
-
-<img src="docs/images/ER图示例.drawio.svg" style="zoom:85%;" />
-
-#### 4.1.2.2 逻辑模型设计
-
-相较于概念模型，逻辑模型会包含更多的细节信息，例如实体的属性、用于关联两个实体的字段等等。需要注意的是，逻辑模型并不关注具体的数据库实现（例如MySQL或者Oracle）。下图是上述选课系统数据库的逻辑模型。
-
-<img src="docs/images/ER模型-逻辑模型.drawio.svg" style="zoom: 50%;" />
-
-#### 4.1.2.3 物理模型设计
-
-相较于逻辑模型，物理模型会包含更多的与所选数据库相关的具体信息，例如存储引擎、字段类型、索引等信息。一般而言，物理模型会包含最终建表所需的所有信息，下图是上述选课系统数据库的物理模型。
-
-<img src="docs/images/ER模型-物理模型.drawio.svg" style="zoom:50%;" />
-
-## 4.2 数据库设计实操
-
-### 4.2.1 概念模型设计
-
-根据原型可得，本项目包含的实体有**公寓**、**房间**、**用户(租客)**、**租约(合同)**、**看房预约**、**浏览历史**和**后台管理系统用户**，各实体间的关系如下
-
-<img src="docs/images/项目模型-概念模型.drawio.svg" style="zoom:50%;" />
-
-### 4.2.2 逻辑模型设计
-
-根据原型明确各实体所需属性并明确各表关联字段，得到的完整的逻辑模型如下图所示。下面逐一分析。
-
-![](docs/images/项目模型-逻辑模型.drawio.svg)
-
-#### 4.2.2.1 公寓信息
-
-公寓信息包含的属性有`公寓名称`、`公寓简介`、`公寓地址`、`公寓联系方式`、`公寓图片`、`公寓标签`、`公寓杂费`、`公寓发布状态`，这部分的逻辑模型如下图所示
-
-<img src="docs/images/项目模型-逻辑模型-公寓信息.drawio.svg" style="zoom: 33%;" />
-
-#### 4.2.2.2 房间信息
-
-房间信息包含的属性有`房间号`、`房间租金`、`房间所属公寓`、`房间可选租期`、`房间可选支付方式`、`房间属性`、`房间标签`、`房间配套`、`房间图片`、`房间发布状态`，这部分的逻辑模型如下图所示
-
-<img src="docs/images/项目模型-逻辑模型-房间信息.drawio.svg" style="zoom:33%;" />
-
-#### 4.2.2.3 用户信息
-
-用户信息包含的属性有`手机号码`、`密码`、`头像`、`昵称`、`账号状态`，这部分的逻辑模型如下
-
-<img src="docs/images/项目模型-逻辑模型-用户信息.drawio.svg" alt="项目模型-逻辑模型-用户信息.drawio" style="zoom:33%;" />
-
-#### 4.2.2.4 看房预约信息
-
-看房预约包含的属性有`预约用户信息`、`预约公寓信息`、`预约时间`、`备注信息`、`预约状态`，这部分的逻辑模型如下
-
-<img src="docs/images/项目模型-逻辑模型-看房预约.drawio.svg" style="zoom:33%;" />
-
-#### 4.2.2.5 租约信息
-
-租约信息包含`签约用户信息`，`签约房间信息`、`租期`、`支付方式`、`租约来源`、`租金`、`押金`，这部分的逻辑模型如下
-
-<img src="docs/images/项目模型-逻辑模型-租约信息.drawio.svg" style="zoom:33%;" />
-
-
-
-#### 4.2.2.6 浏览历史信息
-
-浏览历史指的是用户浏览房间详情的历史，包含的属性有`用户信息`、`房间信息`、`浏览时间`，这部分的逻辑模型如下
-
-<img src="docs/images/项目模型-逻辑模型-浏览历史.drawio.svg" alt="项目模型-逻辑模型-浏览历史.drawio" style="zoom:33%;" />
-
-#### 4.2.2.7 后台管理用户信息
-
-后台管理系统用户包含的属性有，这部分的逻辑模型如下
-
-<img src="docs/images/项目模型-逻辑模型-后台用户.drawio.svg" style="zoom:33%;" />
-
-### 4.2.3 物理模型设计
-
-本项目采用MySQL数据库，所有表均使用InnoDB存储引擎，完整的物理模型如下图，详细信息可参考资料中的数据库初始化文件`lease.sql`。
-
-![](docs/images/项目模型-物理模型.drawio.svg)
-
-**注意**：
-
-- 所有表均省略了`create_time`、`update_time`、`is_deleted`三个字段。
-- 所有的状态或类型字段（例如租约状态），均使用数字表示。
-
-# 5. 接口定义
-
-## 5.1 后台管理系统接口定义
-
-### 5.1.1 公寓信息管理
-
-#### 5.1.1.1 属性管理
-
-属性管理页面包含公寓和房间各种可选的属性信息，其中包括**房间的可选支付方式**、**房间的可选租期**、**房间的配套**、**公寓的配套**等等。其所需接口如下
-
-- **房间支付方式管理**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-属性管理-支付方式.png)
-
-  **所需接口如下**
-
-    - `查询全部支付方式列表`
-    - `保存或更新支付方式`
-    - `根据ID删除支付方式`
-
-- **房间租期管理**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-属性管理-租期管理.png)
-
-  **所需接口如下**
-
-    - `查询全部租期列表`
-    - `保存或更新租期`
-    - `根据ID删除租期`
-
-- **标签管理**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-属性管理-标签管理.png)
-
-  **所需接口如下**
-
-    - `保存或更新标签`
-    - `查询标签列表`
-    - `根据ID删除标签`
-
-- **配套管理**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-属性管理-配套管理.png)
-
-  **所需接口如下**
-
-    - `保存或更新配套`
-    - `查询配套列表`
-    - `根据ID删除配套`
-
-- **房间基本属性管理**
-
-  **页面如下**
-
-  ![接口定义-后台-属性管理-房间基本属性](docs/images/接口定义-后台-属性管理-房间基本属性.png)
-
-  **所需接口如下**
-
-    - `保存或更新属性名称`
-    - `保存或更新属性值`
-    - `查询全部属性名称和属性值列表`
-    - `根据ID删除属性名称`
-
-    - `根据ID删除属性值`
-
-- **公寓杂费管理**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-属性管理-杂费管理.png)
-
-  **所需接口如下**
-
-    - `保存或更新杂费名称`
-    - `保存或更新杂费值`
-    - `查询全部杂费名称和杂费值列表`
-    - `根据ID删除杂费名称`
-
-    - `根据ID删除杂费值`
-
-#### 5.1.1.2 公寓管理
-
-- **公寓列表页面**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-公寓管理-公寓列表.png)
-
-  **所需接口如下**
-
-    - `根据条件分页查询公寓列表`
-
-    - 查询条件所需接口
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-    - `根据ID修改公寓发布状态`
-    - `根据ID删除公寓信息`
-
-- **公寓详情页面**
-
-  **页面如下**
-
-  <img src="docs/images/接口定义-后台-公寓管理-公寓详情.png" style="zoom: 33%;" />
-
-  **所需接口如下**
-
-    - `根据ID查询公寓详细信息`（用作修改时的表单回显）
-    - `保存或更新公寓信息`
-    - 表单所需接口
-
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `查询公寓配套列表`
-        - `查询公寓标签列表`
-        - `查询公寓杂费信息列表`
-        - `上传图片`
-
-#### 5.1.1.3 房间管理
-
-- **房间列表页面**
-
-  **页面如下**
-
-  ![接口定义-后台-公寓管理-房间列表](docs/images/接口定义-后台-公寓管理-房间列表.png)
-
-  **所需接口如下**
-
-    - `根据条件分页查询房间列表`
-
-    - 查询条件所需接口
-
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `根据区县ID查询公寓列表`
-    - `根据ID修改房间发布状态`
-    - `根据ID删除房间信息`
-
-- **房间详情页面**
-
-  **页面如下**
-
-  <img src="docs/images/接口定义-后台-公寓管理-房间详情.png" style="zoom:33%;" />
-
-  **所需接口如下**
-
-    - `根据ID查询房间详细信息`（用作修改时的表单回显）
-    - `保存或更新房间信息`
-    - 表单所需接口
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `根据区县ID查询公寓列表`
-        - `查询房间属性列表`
-        - `查询房间标签列表`
-        - `查询全部支付方式列表`
-        - `查询租期列表`
-        - `上传图片`
-
-### 5.1.2 租赁管理
-
-#### 5.1.2.1 预约看房管理
-
-- **看房预约列表页面**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-看房预约管理-预约列表.png)
-
-  **所需接口如下**
-
-    - `分页查询预约信息列表`
-
-    - 查询条件所需接口
-
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `根据区县ID查询公寓列表`
-    - `根据ID更新预约状态`
-
-#### 5.1.2.2 租约管理
-
-- **租约列表页面**
-
-  **页面如下**
-
-  ![接口定义-后台-看房预约管理-预约列表](docs/images/接口定义-后台-租约管理-租约列表.png)
-
-  **所需接口如下**
-
-    - `根据条件分页查询租约信息列表`
-    - 查询条件所需接口
-
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `根据区县ID查询公寓列表`
-    - `根据ID更新租约状态`
-    - `根据ID删除租约信息`
-
-- **租约详情页面**
-
-  **页面如下**
-
-  <img src="docs/images/接口定义-后台-租约管理-租约详情.png" style="zoom:33%;" />
-
-  **所需接口**
-
-    - `根据ID查询租约信息`（用作更新租约时的表单回显）
-    - `保存或修改租约信息`
-    - 表单所需接口
-
-        - `查询省份列表`
-        - `根据省份ID查询城市列表`
-        - `根据城市ID查询区县列表`
-        - `根据区县ID查询公寓列表`
-        - `根据公寓ID查询房间列表`
-        - `查询可选支付方式列表`
-        - `查询可选租期列表`
-
-### 5.1.3 用户管理
-
-#### 5.1.3.1 用户列表页面
-
-**页面如下**
-
-<img src="docs/images/接口定义-后台-用户管理-用户列表.png" style="zoom: 50%;" />
-
-**所需接口如下**
-
-- `分页查询用户信息列表`
-- `根据用户ID更新账号状态`
-
-### 5.1.4 系统管理
-
-#### 5.1.4.1 系统用户岗位管理
-
-- **岗位列表页面**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-系统岗位管理-岗位列表.png)
-
-  **所需接口如下**
-
-    - `分页查询岗位信息列表`
-    - `根据ID修改岗位状态`
-    - `根据ID删除岗位`
-
-- **岗位详情页面**
-
-  **页面如下**
-
-  <img src="docs/images/接口定义-后台-系统岗位管理-岗位详情.png" style="zoom: 50%;" />
-
-  **所需接口如下**
-
-    - `根据ID查询岗位详细信息`（用作修改时的表单回显）
-    - `保存或更新岗位信息`
-
-#### 5.1.4.2 系统用户信息管理
-
-- **系统用户列表页面**
-
-  **页面如下**
-
-  ![](docs/images/接口定义-后台-系统用户管理-用户列表.png)
-
-  **所需接口如下**
-
-    - `根据条件分页查询系统用户列表`
-    - `根据ID修改用户状态`
-    - `根据ID删除系统用户信息`
-
-  **所需接口如下**
-
-- **系统用户详情页面**
-
-  **页面如下**
-
-  <img src="docs/images/接口定义-后台-系统用户管理-用户详情.png" style="zoom: 50%;" />
-
-  **所需接口如下**
-
-    - `根据ID查询系统用户详细信息`
-    - `保存或更新系统用户信息`
-    - `表单所需接口`
-        - 查询岗位列表
-
-### 5.1.5 登录管理
-
-#### 5.1.5.1 登录页面
-
-**页面如下**
-
-<img src="docs/images/接口定义-后台-登录管理.png" style="zoom:40%;" />
-
-**所需接口如下**
-
-- `获取图形验证码`
-- `请求登录`
-- `获取登录用户信息`
-
-## 5.2 移动端接口定义
-
-### 5.2.1 登录
-
-#### 5.2.1.1 登录页面
-
-页面如下
-
-<img src="docs/images/移动端-登录页面.png" style="zoom: 50%; border: 1px solid rgb(0, 0, 0);" />
-
-所需接口如下
-
-- `获取短信验证码`
-- `请求登录`
-- `获取登录用户基本信息`
-
-### 5.2.2 找房
-
-#### 5.2.2.1 房间列表页面
-
-页面如下
-
-<img src="docs/images/移动端-房间列表.png" style="zoom:50%;border: 1px solid #000;" />
-
-所需接口如下
-
-- `根据查询条件分页查询房间列表`
-- 查询条件所需接口
-
-    - `查询省份列表`
-    - `根据省份ID查询城市信息`
-    - `根据城市ID查询区县信息`
-    - `查询支付方式列表`
-
-#### 5.2.2.2 房间详情页面
-
-页面如下
-
-<img src="docs/images/移动端-房间详情.png" style="zoom:50%;" />
-
-所需接口如下
-
-- `根据ID查询房间详细信息`
-
-#### 5.2.2.3 公寓详情页面
-
-页面如下
-
-<img src="docs/images/移动端-公寓详情.png" style="zoom:50%;" />
-
-所需接口如下
-
-- `根据ID查询公寓详细信息`
-- `根据公寓ID查询房间列表`
-
-### 5.2.3 个人中心
-
-#### 5.2.3.1 浏览历史
-
-页面如下
-
-<img src="docs/images/移动端-浏览历史.png" style="zoom:50%; border: 1px solid #000;" />
-
-所需接口如下
-
-- `查询登录用户的浏览历史列表`
-
-#### 5.2.3.2 看房预约
-
-- **看房预约列表页面**
-
-  页面如下
-
-  <img src="docs/images/移动端-看房预约列表.png" style="zoom:50%;border: 1px solid #000;" />
-
-  所需接口如下
-
-    - `查询登录用户的看房预约列表`
-
-- **看房预约详情页面**
-
-  页面如下
-
-  <img src="docs/images/移动端-看房预约详情.png" style="zoom:50%;" />
-
-  所需接口如下
-
-    - `根据ID查询看房预约详细信息`
-    - `保存或更新看房间预约信息`
-
-#### 5.2.3.3 租约管理
-
-- **租约列表页面**
-
-  页面如下
-
-  <img src="docs/images/移动端租约-列表-1.png" style="zoom:50%;border: 1px solid #000" />
-
-  <img src="docs/images/移动端租约-列表-2.png" style="zoom:50%;border: 1px solid #000" />
-
-  所需接口如下
-
-    - `查询登录用户的租约列表`
-    - `根据ID修改租约状态`
-
-- **租约详情页面**
-
-  页面如下
-
-  <img src="docs/images/移动端租约-详情.png" style="zoom:50%; " />
-
-  所需接口如下
-
-    - `根据ID查询租约详细信息`
-    - `保存或修改租约信息`
-    - 表单所需接口
-        - `根据房间ID查询可选支付方式列表`
-        - `根据房间ID查询可选租期列表`
+---
 
 ## 关键数字
 
-以下来自仓库源码、`lease.sql` 与上文业务概述，是工程结构统计，不是性能压测数据：
+| 指标 | 结果 | 口径 |
+| --- | --- | --- |
+| Maven 模块 | **5 个** | 根 `pom.xml` 聚合 common / model / web，web 下嵌套 web-admin、web-app（2026-12-19 实测） |
+| 启动服务 | **2 个** | `AdminWebApplication`（web-admin，8080）、`AppWebApplication`（web-app） |
+| Java 源文件 | **302 个** | 不含 `target/`，2026-12-19 实测 |
+| Controller / Mapper | **25 个 / 54 个** | `*Controller.java` 与 `*Mapper.java` 实测 |
+| 数据库 | **28 张表 / 5258 条 INSERT** | 根目录 `lease.sql`（508KB，含初始化数据，2026-12-19 实测） |
+| 前端工程 | **2 个** | 运营后台 admin（59 个 `.vue`，Element Plus）+ 租客 H5 house-h5（23 个 `.vue`，Vant），合计 82 个 `.vue` |
+| 在线演示端 | **3 个** | 运营后台 / 租客端 / 管家端，均为静态 mock |
+| 技术基线 | **Boot 4.0.10 / JDK 25** | MyBatis-Plus 3.5.18.1 · MySQL · Redis · MinIO · Knife4j |
+| 构建验证 | **compile 通过** | 2026-12-19 本机 `mvn -DskipTests compile` EXIT=0 |
 
-- **3 个演示端**：运营后台（房源 / 租赁 / 用户管理）、租客端（找房 / 看房 / 租约）、管家端（移动作业）
-- **5 个 Maven 模块**：common / model / web，以及 web 下的 web-admin、web-app 两个子模块；另有 admin、house-h5 两个独立 Vue3 前端工程
-- **302 个 Java 文件、82 个 Vue 页面、28 张数据表**（`lease.sql`）
-- **7 个租约状态**：签约待确认、已签约、已取消、已到期、退租待确认、已退租、续约待确认
-- **前后端分离**：前端 Vue 3.5 + Element Plus + Pinia，后端 Spring Boot 4.0.10 + JDK 25 + Spring MVC + MyBatis-Plus 3.5.18.1
-- 文档含**后台接口定义**与**移动端接口定义**两套完整章节
+<sub>数字来自仓库源码、`lease.sql`、`package.json` 与本机构建统计，不是性能压测数据；演示站只证明界面，不证明后端。</sub>
 
-## 启动命令
+---
 
-工程前后端分离，按后端 → 前端顺序启动：
+## 为什么选它
 
-```bash
-# 后端：Spring Boot 多模块工程（itxinfei-apartment-common / admin 等），根目录 mvn 构建
-mvn clean install
-# 启动后台管理服务端；前端 itxinfei-apartment-admin 执行 npm install && npm run dev
+| 差异点 | 做到什么 |
+| --- | --- |
+| **租赁业务闭环完整** | 公寓 / 房间 / 看房预约 / 租约 / 浏览历史 / 后台用户七类核心实体，租约 7 状态流转 |
+| **前后端分离、双前端** | 运营后台 Vue3 + Element Plus + ECharts + Pinia，租客 H5 Vue3 + Vant + Pinia，各自独立工程 |
+| **教学资料齐全** | `docs/images/` 208 个设计 / 接口截图，`docs/origin/` 保留 drawio 源图（业务流程、ER、登录流程、部署架构等） |
+| **自带建库与种子数据** | `lease.sql` 含 28 张表与 5258 条 INSERT，导入即可获得演示数据 |
+| **接口文档可查** | 后端集成 Knife4j（OpenAPI），仓库文档另含后台与移动端两套接口定义 |
+| **图片存储自建** | MinIO 兼容 S3，房源图片不依赖付费云 OSS |
+| **附带三端可点演示** | `docs/demo/` 覆盖运营后台、租客端、管家端，不起后端就能看界面原型 |
+
+<details>
+<summary>展开：模块与前端明细</summary>
+
+### 后端模块
+
+| 模块 | 职责 |
+| --- | --- |
+| `itxinfei-apartment-common` | 通用工具、统一返回体、异常与基础配置 |
+| `itxinfei-apartment-model` | 实体、DTO 与数据模型 |
+| `itxinfei-apartment-web` | Web 聚合模块，下含两个启动服务 |
+| `itxinfei-apartment-web/itxinfei-apartment-web-admin` | 运营后台 API（`AdminWebApplication`，端口 8080） |
+| `itxinfei-apartment-web/itxinfei-apartment-web-app` | 租客移动端 API（`AppWebApplication`，端口以其 `application.yml` / 配置中心为准） |
+
+### 前端工程
+
+| 目录 | 包名 | 技术栈 | 说明 |
+| --- | --- | --- | --- |
+| `itxinfei-apartment-admin` | `itxinfei-apartment-admin` | Vue3 + Vite + Element Plus + ECharts + Pinia + 高德地图 | 运营后台，`npm run dev` |
+| `itxinfei-apartment-house-h5` | `itxinfei-apartment-house-h5` | Vue3 + Vite + Vant + Pinia + 高德地图 | 租客移动端 H5，`npm run dev`（`engines.node >=16`，建议 Node 24.16.0） |
+
+</details>
+
+---
+
+## 界面
+
+> ⚠️ 以下为仓库自带静态演示站 `docs/demo/` 的 **mock 截图**（2026-12-15 用 Chrome 实拍），数据全为前端假数据，**不对接真实后端、非 192.168.20.88 运行环境**；真实房源、租约与图片需后端部署后替换。租客端与管家端暂无截图。
+
+<table>
+<tr>
+<td align="center" width="50%">
+  <img src="docs/screenshots/demo-admin.png" alt="运营后台工作台" width="100%" style="border:1px solid #e5e7eb;border-radius:6px;"/>
+  <br/><sub><b>运营后台 · 工作台</b> · 房源 / 租赁 / 用户概览（mock）</sub>
+</td>
+<td align="center" width="50%">
+  <img src="docs/screenshots/demo-admin-narrow-01.png" alt="运营后台窄屏适配" width="100%" style="border:1px solid #e5e7eb;border-radius:6px;"/>
+  <br/><sub><b>运营后台 · 1024 窄屏</b> · 卡片重排</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+  <img src="docs/screenshots/demo-login.png" alt="运营后台登录页" width="100%" style="border:1px solid #e5e7eb;border-radius:6px;"/>
+  <br/><sub><b>运营后台 · 登录页</b> · 演示账号预填，仅静态校验</sub>
+</td>
+<td align="center" width="50%">
+  <img src="docs/screenshots/demo-portal.png" alt="演示入口页" width="100%" style="border:1px solid #e5e7eb;border-radius:6px;"/>
+  <br/><sub><b>演示入口页</b> · 运营 / 租客 / 管家三端卡片</sub>
+</td>
+</tr>
+</table>
+
+完整可点界面见[在线演示](https://itxinfei-apartment.pages.dev/demo/)。
+
+---
+
+## 架构
+
+```text
+接入层   运营后台 admin（Element Plus）· 租客 H5 house-h5（Vant）· 管家端（docs/demo 静态演示）
+应用层   web-admin(8080) · web-app（Spring MVC + Knife4j）
+支撑层   itxinfei-apartment-model（实体/DTO）· itxinfei-apartment-common（工具/返回体）
+数据层   MySQL（lease.sql，28 表）· Redis（缓存/验证码）· MinIO（房源图片）
 ```
 
-## 界面截图
+<p align="center"><img src="docs/apartment-architecture.svg" alt="心飞公寓分层架构" width="92%"/></p>
 
-> 以下为仓库自带在线演示站（`docs/demo/`，静态演示数据，不对接真实后端）的真实运行截图，2026-12-15 用 Chrome 实拍，未做修饰。
+<details>
+<summary>展开：配置与口径说明</summary>
 
-<div align="center">
-<img src="docs/screenshots/demo-admin.png" alt="运营后台 · 工作台" width="100%">
-</div>
+- 运营后台服务 `web-admin` 的 `application.yml` 显式配置 `server.port: 8080`，数据源为 MySQL（HikariCP 连接池），并含 Redis（6379）配置；`web-app` 模块当前未在本地 `application.yml` 显式声明 `server.port`，实际端口以其配置文件 / 启动日志为准，同机启动两个服务时注意端口错开。
+- 后端为**单体多模块工程**（无 Spring Cloud / Nacos / 网关），admin 与 app 是同一工程下的两个启动服务。
+- 架构图为简化分层（接入 / 应用 / 支撑 / 公共），MySQL、Redis、MinIO 等中间件以各模块 `application.yml` 与实际部署为准。
 
-<p align="center"><sub>运营后台 · 工作台</sub></p>
+</details>
 
-<div align="center">
-<img src="docs/screenshots/demo-admin-narrow-01.png" alt="运营后台 · 1024 窄屏适配" width="100%">
-</div>
+---
 
-<p align="center"><sub>运营后台 · 1024 窄屏适配</sub></p>
+## 技术栈
 
-<div align="center">
-<img src="docs/screenshots/demo-login.png" alt="运营后台 · 登录页" width="100%">
-</div>
+| 层 | 选型 |
+| --- | --- |
+| 后端 | JDK 25 · Spring Boot **4.0.10** · Spring MVC · MyBatis-Plus 3.5.18.1（MyBatis 增强） |
+| 持久 / 缓存 / 存储 | MySQL（驱动由 Boot BOM 管理）· Redis（spring-data-redis）· MinIO 8.x（S3 兼容对象存储） |
+| 接口文档 | Knife4j（OpenAPI 3，pom 中 5 处依赖） |
+| 工具 | Lombok · Hutool / fastjson 等（以各模块 pom 为准） |
+| 运营前端 | Vue 3 · Vite · Element Plus · ECharts · Pinia（持久化插件）· Vue Router · Axios · 高德地图 JSAPI |
+| 租客前端 | Vue 3 · Vite · Vant · Pinia · Vue Router · Axios · 高德地图 JSAPI · dayjs |
+| 构建与 CI | Maven 多模块 · GitHub Actions（`ci.yml` 编译 + `deploy-cf-pages.yml` 官网部署） |
 
-<p align="center"><sub>运营后台 · 登录页</sub></p>
+<sub>版本取自根 `pom.xml`、各模块 `pom.xml` 与两个前端 `package.json` 实测（2026-12-19）；MySQL、Redis、MinIO 运行版本以部署手册与现场环境为准。</sub>
 
-<div align="center">
-<img src="docs/screenshots/demo-portal.png" alt="演示入口页" width="100%">
-</div>
+---
 
-<p align="center"><sub>演示入口页</sub></p>
+## 启动
+
+**前置环境**：JDK 25、Maven 3.9+、MySQL 8.0+、Redis、MinIO（房源图片上传；不启用时图片上传功能不可用，启动日志可能出现连接告警）。前端需 Node 24.16.0（根 `.nvmrc` 已固化；house-h5 的 `engines.node >=16`，建议与心飞基线一致使用 24.16.0）。
+
+**第 1 步：导入数据库。** 根目录 `lease.sql` 含 28 张表与 5258 条初始化数据：
+
+```bash
+mysql -uroot -p -e "CREATE DATABASE IF NOT EXISTS apartment DEFAULT CHARACTER SET utf8mb4;"
+mysql -uroot -p apartment < lease.sql
+```
+
+**第 2 步：构建后端。**
+
+```bash
+git clone https://gitee.com/itxinfei/itxinfei-apartment.git
+cd itxinfei-apartment
+mvn -DskipTests clean install
+```
+
+2026-12-19 本机 `mvn -DskipTests compile` EXIT=0。
+
+**第 3 步：启动两个后端服务。** 先起 MySQL / Redis / MinIO，再分别运行：
+
+```bash
+# 运营后台 API（8080）
+mvn -pl itxinfei-apartment-web/itxinfei-apartment-web-admin -am spring-boot:run
+# 租客移动端 API（端口以 web-app 配置 / 启动日志为准）
+mvn -pl itxinfei-apartment-web/itxinfei-apartment-web-app -am spring-boot:run
+```
+
+> 也可在 IDE 分别运行 `AdminWebApplication` 与 `AppWebApplication`；数据源、Redis、MinIO 地址与口令在各模块 `application.yml` 中配置，部署时替换为实际值，不要把真实密钥提交进仓库。
+
+**第 4 步：启动两个前端。**
+
+```bash
+# 运营后台
+cd itxinfei-apartment-admin
+npm install && npm run dev
+
+# 租客 H5
+cd ../itxinfei-apartment-house-h5
+npm install && npm run dev
+```
+
+两个前端的 Vite 代理目标取自环境变量 `VITE_APP_BASE_URL`（见各自 `vite.config.*`），本地联调时将其指向对应后端服务（admin 默认对接 8080）；生产构建分别使用 `npm run build`。
+
+**配置替换提醒：**
+
+- `application.yml` 中 MySQL / Redis / MinIO 地址与口令为开发默认值，部署必须替换；MinIO 的 accessKey / secretKey 与 bucket 需按实际环境配置。
+- 高德地图 JSAPI key、短信验证码等第三方凭据走环境变量或配置中心，不要硬编码提交。
+- 开发默认口令与 `localhost` / 内网地址不得直接用于生产。
+
+**只想看界面、不起后端：** 直接访问[在线演示](https://itxinfei-apartment.pages.dev/demo/)，入口访问码 `itxinfei`（Cloudflare 与 GitHub Pages 一致）；运营后台 / 租客端 / 管家端均为 `admin / demo123456` 已预填，直接点「登录」即可（静态演示不校验密码），所有写操作只在前端模拟。
+
+> 以上启动步骤依据 `pom.xml`、`application.yml`、`lease.sql` 与两个前端 `package.json` / `vite.config` 整理；租约状态机、图片上传、短信与登录鉴权未在完整环境跑通，首次启动请以各服务日志为准。
+
+---
+
+## 文档与资源
+
+| 内容 | 位置 |
+| --- | --- |
+| 在线演示（运营后台 / 租客端 / 管家端） | [`docs/demo/`](docs/demo/)（部署产物见官网 `/demo/`） |
+| 分层架构图 | [`docs/apartment-architecture.svg`](docs/apartment-architecture.svg) |
+| 数据库初始化脚本（28 表 + 5258 条数据） | [`lease.sql`](lease.sql) |
+| 运营后台前端 | [`itxinfei-apartment-admin/`](itxinfei-apartment-admin/) |
+| 租客 H5 前端 | [`itxinfei-apartment-house-h5/`](itxinfei-apartment-house-h5/) |
+| 设计与接口截图（208 个文件） | [`docs/images/`](docs/images/) |
+| drawio 源图（业务 / ER / 登录 / 部署） | [`docs/origin/`](docs/origin/) |
+| 课程说明文档 | 尚硅谷 Java 项目（尚庭公寓）与 Linux 基础课程笔记属内部学习资料，未随开源版发布；相关配图与源图见 [`docs/images/`](docs/images/) 与 [`docs/origin/`](docs/origin/) |
+| 官网静态产物（Astro 构建） | [`docs/index.html`](docs/index.html)（源码在 Astro 母版工程，勿手改构建产物） |
+| 商业交付方案 | [`docs/paid/商业交付方案-apartment.md`](docs/paid/商业交付方案-apartment.md)　|　[Word 版](docs/paid/商业交付方案-apartment.docx) |
+| 贡献指南 | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
+| 开源协议 | [`LICENSE`](LICENSE)（**GPL-3.0**） |
+
+---
 
 ## 边界
 
-- 这是公寓租赁平台的学习 / 二次开发工程，移动端体验地址为课程演示服务，不代表生产可用性。
-- 未做生产级压测与安全审计，接真实房源与支付前请自行补齐验证。
+诚实说清楚，免得你踩坑：
 
-## License
+- **教学 / 二次开发工程，不是开箱即用的生产长租平台**：`docs/demo/` 三端为静态 mock，不连 8080 / web-app 后端，不能验证真实租约流转、看房预约、图片上传与登录鉴权。
+- **协议为 GPL-3.0（copyleft）**：本仓 `LICENSE` 为 GNU GPL v3.0（2026-12-19 实测，非 Apache-2.0）；基于本仓修改并对外分发 / 提供网络服务时，需遵守 GPL-3.0 的开源与衍生作品许可要求，商业闭源交付前请自行评估或联系作者确认授权。旧版 README 商业段中「Apache-2.0 开源」的表述为模板误写，以 `LICENSE` 为准。
+- **web-app 端口未在本地配置显式声明**：`web-admin` 为 8080，`web-app` 端口以其 `application.yml` / 启动日志为准，同机启动需错开；仓库未提供 docker-compose / Dockerfile（2026-12-19 实测）。
+- **中间件集成未完整验证**：Redis 缓存 / 验证码、MinIO 图片上传、Knife4j 文档、高德地图与短信等以代码与配置为准，未在完整环境做并发、资金与可靠性验证；租约涉及押金 / 租金，真实支付与对账需自行接入。
+- **课程资料含外部链接与历史环境**：旧 README 中的墨刀原型链接、课程镜像 / 内网地址为教学时期资料，可能失效或公网不可达；`docs/images/` 与 `docs/origin/` 为设计过程资产，不代表当前运行界面。
+- **无压测报告与安全审计**：关键数字是源码结构、SQL 脚本与本机编译统计，不是性能或生产数据；接真实房源、租客与支付前请自行完成容量、安全、密钥、备份与合规评估。
 
-本项目基于 [GNU General Public License v3.0](https://www.gnu.org/licenses/gpl-3.0.html) 开源，详见根目录 [LICENSE](LICENSE)。
+---
 
-## 联系
+## 开源版与商业交付
+
+> 本仓商业交付方案（模块划分、价格、工期、验收口径与常见问题）：[在线查看方案](docs/paid/商业交付方案-apartment.md)　|　[下载 Word 版](docs/paid/商业交付方案-apartment.docx)
+
+本仓源码以 **GPL-3.0** 协议开源（见 [`LICENSE`](LICENSE)），可自由学习、修改与分发，但需遵守 GPL-3.0 的 copyleft 条款；若需要闭源商用、私有化部署或由我方承担交付，可联系商业授权与定制。上面边界那节是实话：开源版提供前后端骨架、建库脚本与教学资料，但真实支付、短信、地图与生产部署仍需补齐。
+
+| 项目 | 开源版（本仓库） | 商业交付 |
+| --- | --- | --- |
+| 前端 | 运营后台 + 租客 H5 源码 | 运营后台、租客端、管家端按品牌与业务交付 |
+| 后端 | 5 模块单体骨架 + 28 表脚本 | 租约状态机、预约、合同与权限按真实租赁流程跑通 |
+| 支付与押金 | 未接真实支付 | 微信 / 支付宝、押金 / 租金 / 退款与对账对接 |
+| 部署 | 本地启动命令 | MySQL / Redis / MinIO 编排、Nginx 与域名 HTTPS 部署 |
+| 多端 | 三端静态演示 | 管家 APP / 小程序、消息通知与数据看板 |
+| 业务改造 | 自己改 | 长租 / 短租、公寓 / 分散式房源、多城市多租户定制 |
+
+常见合作方式：私有化部署、按租赁业务流程定制、按年维护。
+
+报价按模块算，不按仓库算。咨询写明「公寓 商业咨询」，说清房源规模、城市与是否已有支付 / 短信资质，我按这个出方案与报价。
+
+## 授权与联系
+
+本项目基于 [GNU General Public License v3.0](LICENSE) 开源，详见 [`LICENSE`](LICENSE)；商业闭源授权与定制请邮件联系。
 
 - 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 - QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
-- 微信公众号：心飞为你飞
+- 微信公众号：心飞为你飞（回复 `itxinfei-apartment` 获取演示入口与资料）
 - Gitee：[gitee.com/itxinfei/itxinfei-apartment](https://gitee.com/itxinfei/itxinfei-apartment)
+- GitHub：[github.com/itxinfei/itxinfei-apartment](https://github.com/itxinfei/itxinfei-apartment)
 
-## 商业交付方案
+---
 
-本仓源码以 Apache-2.0 协议开源，可自由修改与商用，不收授权费。若需要在此基础上部署上线、按你的业务改造，或由我方承担交付，请先看方案：
+## FAQ
 
-- [在线查看方案](docs/paid/商业交付方案-apartment.md)　|　[下载 Word 版](docs/paid/商业交付方案-apartment.docx)
-- 咨询与报价：itxinfei@gmail.com
+**这个仓库的开源协议是 Apache-2.0 还是 GPL-3.0？**
+以根目录 [`LICENSE`](LICENSE) 为准，是 **GPL-3.0**。旧版 README 商业段曾误写 Apache-2.0，已在本次重写中纠正；GPL-3.0 具有 copyleft 要求，闭源商用前请联系作者确认商业授权。
+
+**两个前端工程分别是什么？**
+`itxinfei-apartment-admin` 是运营后台（Vue3 + Element Plus + ECharts，59 个 `.vue`）；`itxinfei-apartment-house-h5` 是租客移动端 H5（Vue3 + Vant，23 个 `.vue`）。两者独立安装依赖、独立启动。
+
+**后端有几个服务、端口是多少？**
+后端是单体多模块工程，含 `web-admin`（8080）与 `web-app` 两个启动服务；`web-app` 未在本地配置显式声明端口，以其 `application.yml` 与启动日志为准，同机启动注意错开。
+
+**`lease.sql` 有初始化数据吗？**
+有。28 张表、5258 条 INSERT（约 508KB），导入后可获得演示用的公寓、房间与账号数据；生产环境应清理种子数据并重置默认口令。
+
+**演示环境怎么进？**
+入口 `https://itxinfei-apartment.pages.dev/demo/`（Cloudflare 与 GitHub Pages 同一访问码 `itxinfei`）；运营后台 / 租客端 / 管家端均为 `admin / demo123456` 已预填，直接点「登录」即可，全部数据是 mock，不连后端。GitHub Pages 为备用镜像。
+
+**这套系统适合拿来做什么？**
+作为公寓租赁 / 长租平台的学习与二次开发参考：看房源、预约、租约状态机与前后端分离怎么组织；可作为租赁业务底座参考，不建议未经评估直接用于生产。
+
+---
+
+## 参与贡献
+
+Issue 与 PR 都欢迎，方向先在 Issue 里聊清楚再动手。主分支统一为 `master`（不使用 `main`）；提交信息遵循 Conventional Commits（`type(scope): 中文简述`）；PR 前在仓库根目录执行 `mvn -q -DskipTests clean package`，前端改动在对应工程执行 `npm run build`。详见 [`CONTRIBUTING.md`](CONTRIBUTING.md)。
+
+---
+
+<p align="center"><sub>心飞公寓 · JDK 25 · Spring Boot 4.0.10 · MyBatis-Plus 3.5.18.1 · GPL-3.0</sub></p>
