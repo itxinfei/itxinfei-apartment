@@ -36,7 +36,7 @@ import java.util.function.BiConsumer;
 import java.util.function.Function;
 
 /**
- * @author liubo
+ * @author itxinfei
  * @description 针对表【apartment_info(公寓信息表)】的数据库操作Service实现
  * @createDate 2023-07-24 15:48:00
  */

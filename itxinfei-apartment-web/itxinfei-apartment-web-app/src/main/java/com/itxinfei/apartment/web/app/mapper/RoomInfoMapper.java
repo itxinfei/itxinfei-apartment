@@ -11,7 +11,7 @@ import org.apache.ibatis.annotations.Param;
 import java.math.BigDecimal;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【room_info(房间信息表)】的数据库操作Mapper
 * @createDate 2023-07-26 11:12:39
 * @Entity com.itxinfei.apartment.model.entity.RoomInfo

@@ -6,7 +6,7 @@ import com.itxinfei.apartment.web.app.vo.apartment.ApartmentItemVo;
 import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【apartment_info(公寓信息表)】的数据库操作Service
 * @createDate 2023-07-26 11:12:39
 */

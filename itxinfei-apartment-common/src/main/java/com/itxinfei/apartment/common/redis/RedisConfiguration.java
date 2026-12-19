@@ -18,7 +18,7 @@ import org.springframework.data.redis.serializer.RedisSerializer;
 /**
  * projectName: com.itxinfei.apartment.common.redis
  *
- * @author: 赵伟风
+ * @author itxinfei
  * description:
  */
 

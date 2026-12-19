@@ -7,7 +7,7 @@ import com.baomidou.mybatisplus.spring.service.IService;
 import java.util.List;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【attr_value(房间基本属性值表)】的数据库操作Service
 * @createDate 2023-07-26 11:12:39
 */

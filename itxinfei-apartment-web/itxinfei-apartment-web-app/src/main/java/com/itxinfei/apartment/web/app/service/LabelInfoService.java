@@ -6,7 +6,7 @@ import com.baomidou.mybatisplus.spring.service.IService;
 import java.util.List;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【label_info(标签信息表)】的数据库操作Service
 * @createDate 2023-07-26 11:12:39
 */

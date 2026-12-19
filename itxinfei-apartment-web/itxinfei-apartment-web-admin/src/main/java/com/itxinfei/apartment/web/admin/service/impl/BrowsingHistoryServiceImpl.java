@@ -7,7 +7,7 @@ import com.itxinfei.apartment.web.admin.mapper.BrowsingHistoryMapper;
 import org.springframework.stereotype.Service;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【browsing_history(浏览历史)】的数据库操作Service实现
 * @createDate 2023-07-24 15:48:00
 */

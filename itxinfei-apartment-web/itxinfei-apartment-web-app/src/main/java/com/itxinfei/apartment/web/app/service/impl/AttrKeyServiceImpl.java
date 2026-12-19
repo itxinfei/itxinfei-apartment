@@ -7,7 +7,7 @@ import com.itxinfei.apartment.web.app.mapper.AttrKeyMapper;
 import org.springframework.stereotype.Service;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【attr_key(房间基本属性表)】的数据库操作Service实现
 * @createDate 2023-07-26 11:12:39
 */

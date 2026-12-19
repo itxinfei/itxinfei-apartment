@@ -1,3 +1,9 @@
 
 # Maven 构建产物
 target/
+
+# 本地密钥与凭据
+application-local*.yml
+*.pem
+*.jks
+*.p12

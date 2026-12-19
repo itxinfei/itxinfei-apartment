@@ -4,7 +4,7 @@ import com.itxinfei.apartment.model.entity.RoomLeaseTerm;
 import com.baomidou.mybatisplus.spring.service.IService;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【room_lease_term(房间租期管理表)】的数据库操作Service
 * @createDate 2023-07-26 11:12:39
 */

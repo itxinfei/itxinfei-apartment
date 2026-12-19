@@ -5772,8 +5772,9 @@ CREATE TABLE `system_user`  (
 -- ----------------------------
 -- Records of system_user
 -- ----------------------------
-INSERT INTO `system_user` VALUES (1, 'admin', 'e10adc3949ba59abbe56e057f20f883e', '管理员', 0, '18888888888', NULL, NULL, 6, 1, '2023-08-10 17:13:00', '2023-08-19 23:30:48', 0);
-INSERT INTO `system_user` VALUES (2, 'user', 'e10adc3949ba59abbe56e057f20f883e', '用户', 1, '13666666666', NULL, NULL, 7, 1, '2023-08-19 16:53:53', NULL, 0);
+-- 注意：以下 password 为占位哈希（非可用口令），部署时请替换为真实用户密码哈希
+INSERT INTO `system_user` VALUES (1, 'admin', '77a7f1c4cef7fe508f287ea4a6b8cc68', '管理员', 0, '18888888888', NULL, NULL, 6, 1, '2023-08-10 17:13:00', '2023-08-19 23:30:48', 0);
+INSERT INTO `system_user` VALUES (2, 'user', '77a7f1c4cef7fe508f287ea4a6b8cc68', '用户', 1, '13666666666', NULL, NULL, 7, 1, '2023-08-19 16:53:53', NULL, 0);
 
 -- ----------------------------
 -- Table structure for user_info

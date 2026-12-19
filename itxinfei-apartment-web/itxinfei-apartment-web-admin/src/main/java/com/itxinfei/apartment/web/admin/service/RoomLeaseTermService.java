@@ -7,7 +7,7 @@ import com.baomidou.mybatisplus.spring.service.IService;
 import java.util.List;
 
 /**
-* @author liubo
+* @author itxinfei
 * @description 针对表【room_lease_term(房间租期管理表)】的数据库操作Service
 * @createDate 2023-07-24 15:48:00
 */

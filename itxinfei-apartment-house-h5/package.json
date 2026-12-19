@@ -1,14 +1,14 @@
 {
   "name": "itxinfei-apartment-house-h5",
-  "homepage": "https://yulimchen.github.io/vue3-h5-template/",
+  "homepage": "https://gitee.com/itxinfei/itxinfei-apartment#readme",
   "version": "0.5.6",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yulimchen/vue3-h5-template.git"
+    "url": "git+https://gitee.com/itxinfei/itxinfei-apartment.git"
   },
   "bugs": {
-    "url": "https://github.com/yulimchen/vue3-h5-template/issues"
+    "url": "https://gitee.com/itxinfei/itxinfei-apartment/issues"
   },
   "engines": {
     "node": ">= 16"

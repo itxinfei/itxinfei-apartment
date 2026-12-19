@@ -27,7 +27,7 @@ import java.math.BigDecimal;
 import java.util.List;
 
 /**
- * @author liubo
+ * @author itxinfei
  * @description 针对表【room_info(房间信息表)】的数据库操作Service实现
  * @createDate 2023-07-26 11:12:39
  */
