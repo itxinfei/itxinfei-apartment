@@ -40,7 +40,7 @@ export default defineComponent({
   .title {
     display: inline-block;
     margin-left: 12px;
-    font-family: Avenir, 'Helvetica Neue', Arial, Helvetica, sans-serif;
+    font-family: 'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
     font-size: 20px;
     font-weight: 600;
     color: #fff;
