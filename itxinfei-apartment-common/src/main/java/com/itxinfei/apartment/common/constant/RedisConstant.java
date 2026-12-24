@@ -3,7 +3,7 @@ package com.itxinfei.apartment.common.constant;
 /**
  * Created with IntelliJ IDEA.
  *
- * @Author: smionf
+ * @Author: itxinfei
  * @Date: 2024/01/25/10:57
  * @Description:
  */

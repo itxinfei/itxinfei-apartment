@@ -6,7 +6,7 @@ import lombok.Data;
 /**
  * Created with IntelliJ IDEA.
  *
- * @Author: smionf
+ * @Author: itxinfei
  * @Date: 2024/01/23/20:37
  * @Description:
  */
@@ -40,7 +40,7 @@ public class LeaseException extends RuntimeException {
     /**
      * @Param: [message]
      * @return:
-     * @Author: simonf
+     * @Author: itxinfei
      * @Date: 2024/1/23
      */
     public LeaseException(String message) {

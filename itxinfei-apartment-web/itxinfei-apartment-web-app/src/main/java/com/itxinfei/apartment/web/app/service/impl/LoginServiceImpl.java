@@ -36,7 +36,7 @@ public class LoginServiceImpl implements LoginService {
      * @Description:
      * @Param: [phone]
      * @return: void
-     * @Author: simonf
+     * @Author: itxinfei
      * @Date: 2024/1/27
      */
     @Override

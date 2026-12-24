@@ -6,7 +6,7 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 /**
  * Created with IntelliJ IDEA.
  *
- * @Author: smionf
+ * @Author: itxinfei
  * @Date: 2024/01/26/21:09
  * @Description:
  */

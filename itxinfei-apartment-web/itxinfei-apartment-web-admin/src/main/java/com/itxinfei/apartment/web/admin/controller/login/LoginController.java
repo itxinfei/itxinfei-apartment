@@ -30,7 +30,7 @@ public class LoginController {
      * http://www.yzcopen.com/img/imgbase64
     * @Param: []
     * @return: com.itxinfei.apartment.common.result.Result<com.itxinfei.apartment.web.admin.vo.login.CaptchaVo>
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/25
     */
     @Operation(summary = "获取图形验证码")

@@ -42,7 +42,7 @@ public class LoginServiceImpl implements LoginService {
      * 公共方法，用于获取验证码
      * @Param: []
      * @return: com.itxinfei.apartment.web.admin.vo.login.CaptchaVo
-     * @Author: simonf
+     * @Author: itxinfei
      * @Date: 2024/1/25
      */
     @Override

@@ -56,7 +56,7 @@ public class SystemUserController {
     * @Description: 返回true或false来标志用户是否可用
     * @Param: [username]
     * @return: com.itxinfei.apartment.common.result.Result<java.lang.Boolean>
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/24
     */
     @Operation(summary = "判断后台用户名是否可用")

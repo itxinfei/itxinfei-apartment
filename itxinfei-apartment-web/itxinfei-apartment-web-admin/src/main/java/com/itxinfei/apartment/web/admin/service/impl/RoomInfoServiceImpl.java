@@ -69,7 +69,7 @@ public class RoomInfoServiceImpl extends ServiceImpl<RoomInfoMapper, RoomInfo>
      * @Description: 先看看lease_agreement里面有没有租约(租约状态是2 ， 5)，没有租约再删除房间
      * @Param: [id]
      * @return: void
-     * @Author: simonf
+     * @Author: itxinfei
      * @Date: 2024/1/24
      */
     @Override

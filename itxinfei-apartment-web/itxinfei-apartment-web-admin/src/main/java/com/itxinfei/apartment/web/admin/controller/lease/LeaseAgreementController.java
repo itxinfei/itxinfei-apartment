@@ -50,7 +50,7 @@ public class LeaseAgreementController {
      * LeaseTerm
     * @Param: [id]
     * @return: com.itxinfei.apartment.common.result.Result<com.itxinfei.apartment.web.admin.vo.agreement.AgreementVo>
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/24
     */
     @Operation(summary = "根据id查询租约信息")

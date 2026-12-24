@@ -150,7 +150,7 @@ public class ApartmentInfoServiceImpl extends ServiceImpl<ApartmentInfoMapper, A
     /**
     * @Param: [id]
     * @return: com.itxinfei.apartment.web.admin.vo.apartment.ApartmentDetailVo
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/23
     */
     @Override
@@ -188,7 +188,7 @@ public class ApartmentInfoServiceImpl extends ServiceImpl<ApartmentInfoMapper, A
      * 用异常流达到快速返回结果的目的
     * @Param: [id]
     * @return: void
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/23
     */
     @Override

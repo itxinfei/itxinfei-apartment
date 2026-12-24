@@ -37,7 +37,7 @@ public class SystemUserServiceImpl extends ServiceImpl<SystemUserMapper, SystemU
      * `system_user`表中的`password`字段不应查询，需要在`SystemUser`的`password`字段的`@TableField`注解中增加`select=false`参数。
     * @Param: [id]
     * @return: com.itxinfei.apartment.web.admin.vo.system.user.SystemUserItemVo
-    * @Author: simonf
+    * @Author: itxinfei
     * @Date: 2024/1/25
     */
     @Override
