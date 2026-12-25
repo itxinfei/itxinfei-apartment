@@ -38,7 +38,7 @@
   <img src="https://img.shields.io/badge/JDK-25-brightgreen" alt="Java 25"/>
   <img src="https://img.shields.io/badge/Spring%20Boot-4.0.10-blueviolet" alt="Spring Boot 4.0.10"/>
   <img src="https://img.shields.io/badge/MyBatis%20Plus-3.5.18.1-green" alt="MyBatis-Plus 3.5.18.1"/>
-  <img src="https://img.shields.io/badge/license-GPL--3.0-blue" alt="License GPL-3.0"/>
+  <img src="https://img.shields.io/badge/license-AGPL--3.0-blue" alt="License AGPL-3.0"/>
 </p>
 
 <p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
@@ -284,7 +284,7 @@ npm install && npm run dev
 | 官网静态产物（Astro 构建） | [`docs/index.html`](docs/index.html)（源码在 Astro 母版工程，勿手改构建产物） |
 | 商业交付方案 | [`docs/paid/商业交付方案-apartment.md`](docs/paid/商业交付方案-apartment.md)　|　[Word 版](docs/paid/商业交付方案-apartment.docx) |
 | 贡献指南 | [`CONTRIBUTING.md`](CONTRIBUTING.md) |
-| 开源协议 | [`LICENSE`](LICENSE)（**GPL-3.0**） |
+| 开源协议 | [`LICENSE`](LICENSE)（**AGPL-3.0**） |
 
 ---
 
@@ -293,7 +293,7 @@ npm install && npm run dev
 诚实说清楚，免得你踩坑：
 
 - **教学 / 二次开发工程，不是开箱即用的生产长租平台**：`docs/demo/` 三端为静态 mock，不连 8080 / web-app 后端，不能验证真实租约流转、看房预约、图片上传与登录鉴权。
-- **协议为 GPL-3.0（copyleft）**：本仓 `LICENSE` 为 GNU GPL v3.0（2026-12-19 实测，非 Apache-2.0）；基于本仓修改并对外分发 / 提供网络服务时，需遵守 GPL-3.0 的开源与衍生作品许可要求，商业闭源交付前请自行评估或联系作者确认授权。旧版 README 商业段中「Apache-2.0 开源」的表述为模板误写，以 `LICENSE` 为准。
+- **协议为 AGPL-3.0（强 copyleft）**：本仓 `LICENSE` 为 GNU AGPL v3.0（2026-12-25 更新）；基于本仓修改并对外分发 / 提供网络服务时，需遵守 AGPL-3.0 的开源与衍生作品许可要求，**通过网络提供服务同样触发开源义务**，商业闭源交付前请自行评估或联系作者确认授权。旧版 README 商业段中「Apache-2.0 开源」的表述为模板误写，以 `LICENSE` 为准。
 - **web-app 端口未在本地配置显式声明**：`web-admin` 为 8080，`web-app` 端口以其 `application.yml` / 启动日志为准，同机启动需错开；仓库未提供 docker-compose / Dockerfile（2026-12-19 实测）。
 - **中间件集成未完整验证**：Redis 缓存 / 验证码、MinIO 图片上传、Knife4j 文档、高德地图与短信等以代码与配置为准，未在完整环境做并发、资金与可靠性验证；租约涉及押金 / 租金，真实支付与对账需自行接入。
 - **课程资料含外部链接与历史环境**：旧 README 中的墨刀原型链接、课程镜像 / 内网地址为教学时期资料，可能失效或公网不可达；`docs/images/` 与 `docs/origin/` 为设计过程资产，不代表当前运行界面。
@@ -305,7 +305,7 @@ npm install && npm run dev
 
 > 本仓商业交付方案（模块划分、价格、工期、验收口径与常见问题）：[在线查看方案](docs/paid/商业交付方案-apartment.md)　|　[下载 Word 版](docs/paid/商业交付方案-apartment.docx)
 
-本仓源码以 **GPL-3.0** 协议开源（见 [`LICENSE`](LICENSE)），可自由学习、修改与分发，但需遵守 GPL-3.0 的 copyleft 条款；若需要闭源商用、私有化部署或由我方承担交付，可联系商业授权与定制。上面边界那节是实话：开源版提供前后端骨架、建库脚本与教学资料，但真实支付、短信、地图与生产部署仍需补齐。
+本仓源码以 **AGPL-3.0** 协议开源（见 [`LICENSE`](LICENSE)），可自由学习、修改与分发，但需遵守 AGPL-3.0 的强 copyleft 条款；若需要闭源商用、私有化部署或由我方承担交付，可联系商业授权与定制。上面边界那节是实话：开源版提供前后端骨架、建库脚本与教学资料，但真实支付、短信、地图与生产部署仍需补齐。
 
 | 项目 | 开源版（本仓库） | 商业交付 |
 | --- | --- | --- |
@@ -334,8 +334,8 @@ npm install && npm run dev
 
 ## FAQ
 
-**这个仓库的开源协议是 Apache-2.0 还是 GPL-3.0？**
-以根目录 [`LICENSE`](LICENSE) 为准，是 **GPL-3.0**。旧版 README 商业段曾误写 Apache-2.0，已在本次重写中纠正；GPL-3.0 具有 copyleft 要求，闭源商用前请联系作者确认商业授权。
+**这个仓库的开源协议是 Apache-2.0 还是 AGPL-3.0？**
+以根目录 [`LICENSE`](LICENSE) 为准，是 **AGPL-3.0**。旧版 README 商业段曾误写 Apache-2.0，已在本次重写中纠正；AGPL-3.0 具有强 copyleft 要求（含网络服务场景），闭源商用前请联系作者确认商业授权。
 
 **两个前端工程分别是什么？**
 `itxinfei-apartment-admin` 是运营后台（Vue3 + Element Plus + ECharts，59 个 `.vue`）；`itxinfei-apartment-house-h5` 是租客移动端 H5（Vue3 + Vant，23 个 `.vue`）。两者独立安装依赖、独立启动。
@@ -360,4 +360,4 @@ Issue 与 PR 都欢迎，方向先在 Issue 里聊清楚再动手。主分支统
 
 ---
 
-<p align="center"><sub>心飞公寓 · JDK 25 · Spring Boot 4.0.10 · MyBatis-Plus 3.5.18.1 · GPL-3.0</sub></p>
+<p align="center"><sub>心飞公寓 · JDK 25 · Spring Boot 4.0.10 · MyBatis-Plus 3.5.18.1 · AGPL-3.0</sub></p>
