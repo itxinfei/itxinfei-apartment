@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     # 该仓已升级 Boot 4.0.10 / JDK 25；admin 前端为 Vue3 + Vite，Node 锁定 24.16.0。
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -28,7 +28,7 @@ jobs:
       run:
         working-directory: itxinfei-apartment-admin
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: actions/setup-node@v4
         with:
           node-version: '24.16.0'
