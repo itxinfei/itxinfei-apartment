@@ -13,7 +13,7 @@ jobs:
     # 该仓已升级 Boot 4.0.10 / JDK 25；admin 前端为 Vue3 + Vite，Node 锁定 24.16.0。
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: '25'
