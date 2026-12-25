@@ -9,10 +9,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-apartment/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/admin/"><b>🖥 运营后台演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/app/"><b>📱 租客端演示</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-apartment/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
+  <a href="https://itxinfei-apartment.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/app/"><b>📱 租客端演示</b></a> ·
+  <a href="https://itxinfei-apartment.pages.dev/demo/butler/"><b>🧑‍💼 管家端演示</b></a>
 </p>
 
 <p align="center">
