@@ -27,7 +27,7 @@
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <mybatis-plus.version>3.5.18.1</mybatis-plus.version>
+        <mybatis-plus.version>3.5.19</mybatis-plus.version>
         <swagger.version>2.9.2</swagger.version>
         <jwt.version>0.13.0</jwt.version>
         <easycaptcha.version>1.6.2</easycaptcha.version>
