@@ -43,7 +43,7 @@
     "path-browserify": "1.0.1",
     "pinia": "4.1.0",
     "pinia-plugin-persistedstate": "3.1.0",
-    "vue": "3.5.46",
+    "vue": "3.5.48",
     "vue-echarts": "6.5.5",
     "vue-router": "5.6.0"
   },
@@ -78,7 +78,7 @@
     "stylelint": "16.26.1",
     "stylelint-declaration-strict-value": "1.13.0",
     "typescript": "6.0.3",
-    "vite": "8.4.1",
+    "vite": "8.4.6",
     "vite-plugin-mock": "2.9.6",
     "vite-plugin-svg-icons": "2.0.1",
     "vite-plugin-vue-setup-extend": "0.4.0",
