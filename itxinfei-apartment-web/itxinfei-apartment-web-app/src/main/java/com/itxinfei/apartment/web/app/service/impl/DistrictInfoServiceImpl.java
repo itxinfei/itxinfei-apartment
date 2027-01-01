@@ -7,7 +7,7 @@ import com.itxinfei.apartment.web.app.mapper.DistrictInfoMapper;
 import org.springframework.stereotype.Service;
 
 /**
-* @author itxinfei
+* @author itxinfei（心飞为你飞）
 * @description 针对表【district_info】的数据库操作Service实现
 * @createDate 2023-07-26 11:12:39
 */

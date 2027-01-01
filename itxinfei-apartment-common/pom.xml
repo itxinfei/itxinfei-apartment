@@ -45,6 +45,14 @@
             <artifactId>minio</artifactId>
         </dependency>
 
+        <!-- minio 8.x 把 okhttp 声明为可选依赖，但 MinioClient.builder() 编译期就要 okhttp3.HttpUrl，
+             缺失会导致 common 模块编译失败（2026-12-28 补） -->
+        <dependency>
+            <groupId>com.squareup.okhttp3</groupId>
+            <artifactId>okhttp</artifactId>
+            <version>4.12.0</version>
+        </dependency>
+
         <!--spring-web-->
         <dependency>
             <groupId>org.springframework.boot</groupId>
