@@ -312,7 +312,7 @@ npm install && npm run dev
 
 ## 授权与联系
 
-本项目基于 [GNU General Public License v3.0](LICENSE) 开源，详见 [`LICENSE`](LICENSE)；商业闭源授权与定制请邮件联系。
+本项目基于 [GNU General Public License v3.0](LICENSE) 开源，详见 [`LICENSE`](LICENSE)；闭源商用、私有化交付与定制适用的**双许可**口径见 [`LICENSE-COMMERCIAL.md`](LICENSE-COMMERCIAL.md)，也可直接邮件联系。
 
 - 邮箱：[itxinfei@gmail.com](mailto:itxinfei@gmail.com)
 - QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
